@@ -1,0 +1,92 @@
+{
+ "summary": "大而厚的板浮力好、穩、容易抓浪，能讓你把時間花在騎浪，而不是一直落水。新手最常見的錯，就是太早買太小的板。",
+ "prerequisites": [],
+ "waveConditions": "小而緩的白浪和軟板最搭。水溫低時加防寒衣，陽光強時穿防磨衣並補擦防曬。",
+ "steps": [
+  {
+   "title": "選長度",
+   "text": "多數成人從 8 到 9 呎開始，最短約 7 呎 6 吋。軟板（Soft-top）撞到比較不痛，也耐用。"
+  },
+  {
+   "title": "選厚度與浮力",
+   "text": "浮力以公升計算，新手至少約為體重公斤數的 0.8 到 1 倍。75 公斤的人約 60 到 75 公升。"
+  },
+  {
+   "title": "綁腳繩",
+   "text": "腳繩（Leash）綁在後腳腳踝，長度大約和板子相同。順便確認尾舵鎖緊。"
+  },
+  {
+   "title": "打蠟",
+   "text": "硬板塗在腳會踩和趴的地方。軟板大多有止滑紋路，不一定需要。"
+  }
+ ],
+ "videos": [
+  {
+   "youtubeId": "OGuztoD86eI",
+   "title": "How To Choose a Beginner Surfboard",
+   "author": "KitePaddleSurf",
+   "note": "新手板的種類和挑選重點。英文，約 10 分鐘。"
+  },
+  {
+   "youtubeId": "8INpXhXddSo",
+   "title": "Choose the BEST Beginner surfboard for you | Sideways Surf Guide",
+   "author": "Sideways",
+   "note": "從長度、浮力、材質三方面快速說明。英文，約 2 分鐘。"
+  },
+  {
+   "youtubeId": "-mhYY_rNqBE",
+   "title": "Choosing Surfboard Volume: A Practical Guide to Volume-to-Weight Ratios",
+   "author": "Surf Simply",
+   "note": "Surf Simply 解釋體重和浮力怎麼對照，適合想深入的人。英文，約 15 分鐘。"
+  }
+ ],
+ "mistakes": [
+  {
+   "problem": "買太小的板",
+   "fix": "照體重算浮力，介於兩個尺寸時選大的。"
+  },
+  {
+   "problem": "照高手的尺寸買",
+   "fix": "買適合現在的你，不是想像中的你。"
+  },
+  {
+   "problem": "只看長度",
+   "fix": "長度、寬度、浮力一起看。"
+  },
+  {
+   "problem": "太早換短",
+   "fix": "能穩定抓到綠浪、會基本轉向後再縮短。"
+  },
+  {
+   "problem": "不檢查腳繩和尾舵",
+   "fix": "每次下水前都拉一拉、搖一搖。"
+  }
+ ],
+ "landDrills": [
+  "算浮力：用體重公斤數乘 0.8 和 1，得到自己的浮力下限範圍。",
+  "下水前檢查：板身有沒有破洞、尾舵緊不緊、腳繩有沒有裂。",
+  "先租再買：同一天試兩種長度，記下哪塊比較容易站起來。"
+ ],
+ "mastered": [
+  "說得出自己適合的長度和浮力。",
+  "能自己裝尾舵、綁腳繩。",
+  "下水前會檢查裝備。",
+  "知道什麼時候可以換小一點的板。"
+ ],
+ "differences": [
+  {
+   "topic": "最短可以多短",
+   "text": "Rapture Surfcamps 建議至少 7 呎 6 吋；Boardcave 則說一般是 7 到 8 呎以上，並提醒太長會不好搬和控制。身材嬌小的人可以取較短的一端。"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Surfboards for Beginners: How to Choose Your First Board（Rapture Surfcamps）",
+   "url": "https://www.rapturecamps.com/learn-to-surf/surf-equipment/surfboards-for-beginners"
+  },
+  {
+   "title": "Beginner's guide to buying a surfboard（Boardcave）",
+   "url": "https://www.boardcave.com.au/information/beginners-guide-to-buying-a-surfboard"
+  }
+ ]
+}

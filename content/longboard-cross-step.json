@@ -1,0 +1,102 @@
+{
+ "summary": "交叉步（Cross step）是一腳跨過另一腳，在長板上前後走動。它比拖著腳滑步更穩，板子也不容易偏。",
+ "prerequisites": [
+  "Trim（Trim）",
+  "減速（Stall）"
+ ],
+ "waveConditions": "緩、長、浪面乾淨的浪。板子進入 Trim、穩定之後再走。",
+ "steps": [
+  {
+   "title": "先進入 Trim",
+   "text": "板子橫著走、速度穩定。不要在減速中或剛起乘時走。"
+  },
+  {
+   "title": "後腳跨過前腳",
+   "text": "重心先移到前腳，再把後腳跨到前面，踩在中線附近。"
+  },
+  {
+   "title": "前腳再往前",
+   "text": "後腳踩穩了，另一腳才離開，回到站姿。"
+  },
+  {
+   "title": "小步、膝蓋軟",
+   "text": "腳保持斜向，不要腳尖朝正前方。肩膀和板子平行，眼睛看前方。"
+  },
+  {
+   "title": "倒著走回來",
+   "text": "順序相反，一樣交叉、一樣慢。"
+  }
+ ],
+ "videos": [
+  {
+   "youtubeId": "zFC-kclfJZs",
+   "title": "How to Cross Step on a Longboard? Step by Step Tutorial by Dana",
+   "author": "Indo Surf Crew - Surf Coaching Journeys",
+   "note": "Dana 分步驟教交叉步。英文，約 5 分鐘。"
+  },
+  {
+   "youtubeId": "ora6fHs_HiY",
+   "title": "Beginner's Guide To Longboarding with Taylor Jensen, Ep. 3: The Cross Step",
+   "author": "Firewire Surfboards",
+   "note": "Taylor Jensen 的交叉步課。英文，約 12 分鐘。"
+  },
+  {
+   "youtubeId": "oetaPG3DKIA",
+   "title": "How I practice cross stepping when its FLAT!",
+   "author": "Longboard Sessions",
+   "note": "沒浪時怎麼在陸上練。英文，約 7 分鐘。"
+  }
+ ],
+ "mistakes": [
+  {
+   "problem": "拖著腳滑步",
+   "fix": "抬腳交叉走。"
+  },
+  {
+   "problem": "急著走",
+   "fix": "一步踩穩再下一步。"
+  },
+  {
+   "problem": "一直看腳",
+   "fix": "看前方浪壁。"
+  },
+  {
+   "problem": "腳尖朝正前方",
+   "fix": "維持斜向站姿。"
+  },
+  {
+   "problem": "走太前面",
+   "fix": "退回一步，板頭不要插水。"
+  }
+ ],
+ "landDrills": [
+  "地上走線：畫一塊板子的大小，來回交叉走，約四步到板頭。",
+  "拆掉尾舵，把長板放在草地或地毯上走。",
+  "倒著走：和往前走一樣多次。"
+ ],
+ "mastered": [
+  "來回走都不晃板。",
+  "不看腳也踩得準。",
+  "走動時板子不轉向。"
+ ],
+ "differences": [
+  {
+   "topic": "步伐大小",
+   "text": "SurferToday 說第一步約與肩同寬；American Surf Magazine 建議又小又輕的步子。以走的時候板子不晃為準。"
+  }
+ ],
+ "sources": [
+  {
+   "title": "How to cross-step on a longboard（SurferToday）",
+   "url": "https://www.surfertoday.com/surfing/how-to-cross-step-on-a-longboard/amp"
+  },
+  {
+   "title": "Cross Stepping: Longboard Antics（Ombe）",
+   "url": "https://ombe.co/guides/cross-stepping-longboard-antics"
+  },
+  {
+   "title": "How to Nose Ride: Guide（American Surf Magazine）",
+   "url": "https://www.americansurfmagazine.com/article/how-to-nose-ride-guide"
+  }
+ ]
+}

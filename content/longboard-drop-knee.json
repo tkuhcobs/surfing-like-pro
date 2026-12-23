@@ -1,0 +1,102 @@
+{
+ "summary": "Drop-knee（跪姿轉向）是把後腳移到要轉的那一側，後膝往板面沉，用弓箭步的姿勢讓長板轉大彎。後膝不需要真的跪在板上。",
+ "prerequisites": [
+  "減速（Stall）",
+  "Trim（Trim）"
+ ],
+ "waveConditions": "緩而開闊的浪面。可以先在白浪或很緩的小浪熟悉腳步。",
+ "steps": [
+  {
+   "title": "走到板尾",
+   "text": "站得夠後面，才有力量帶動板尾。"
+  },
+  {
+   "title": "後腳往旁跨",
+   "text": "後腳移到你要轉的那一側，踩成弓箭步，腳跟抬起。"
+  },
+  {
+   "title": "後膝下沉",
+   "text": "後膝沉到前腿後方，前膝彎，上身保持直。"
+  },
+  {
+   "title": "看要去的方向",
+   "text": "眼睛先看，肩膀打開、手抬起，胸口跟著轉。"
+  },
+  {
+   "title": "踩住轉完",
+   "text": "用後腳前掌壓向板緣，臀部往前帶。轉完站回原位，可以接交叉步。"
+  }
+ ],
+ "videos": [
+  {
+   "youtubeId": "beMvnYEQ268",
+   "title": "DROP KNEE TURNS - The SECRETS to Success Longboard Surfing -The Sunday Glide #77: with Ben Considine",
+   "author": "Ben Considine",
+   "note": "Ben Considine 詳細拆解 Drop-knee。英文，約 18 分鐘。"
+  },
+  {
+   "youtubeId": "8tVOV-Y6oMM",
+   "title": "Beginner's Guide To Longboarding with Taylor Jensen, Ep. 5: The Dropknee Turn",
+   "author": "Firewire Surfboards",
+   "note": "世界冠軍 Taylor Jensen 的長板課。英文，約 10 分鐘。"
+  },
+  {
+   "youtubeId": "7koK-H9fVZc",
+   "title": "The DROP KNEE turn - Longboarding with Ray/Brett/Dan/Benny",
+   "author": "Gary McEvoy LONGBOARD Videos",
+   "note": "不同選手的 Drop-knee 風格。英文，約 2 分鐘。"
+  }
+ ],
+ "mistakes": [
+  {
+   "problem": "上半身往前趴",
+   "fix": "胸口抬起，用腿往下沉。"
+  },
+  {
+   "problem": "站太前面就轉",
+   "fix": "先退到板尾附近。"
+  },
+  {
+   "problem": "看著腳",
+   "fix": "看弧線的終點。"
+  },
+  {
+   "problem": "膝蓋重重跪在板上",
+   "fix": "只往下沉，保留彈性。"
+  },
+  {
+   "problem": "硬轉，浪段不對",
+   "fix": "選緩而開闊的地方再做。"
+  }
+ ],
+ "landDrills": [
+  "弓箭步：後腳往旁後方跨，後膝下沉不碰地，左右各 10 下。膝蓋不舒服就停。",
+  "滑板練習：在長滑板上來回練腳步，戴安全帽和護具。",
+  "白浪練腳步：先在小白浪裡只練換腳，不急著轉。"
+ ],
+ "mastered": [
+  "兩個方向都能轉。",
+  "下沉時身體穩定。",
+  "轉完能順著接走板。"
+ ],
+ "differences": [
+  {
+   "topic": "後膝要沉多低",
+   "text": "Septembertheline 說接近板面但不碰到；另一些教學提到有人會讓膝蓋碰到板面。先不碰，比較好站回來。"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Your Technical Surf Questions Answered Here（Septembertheline）",
+   "url": "https://www.septembertheline.com/blogs/journal/your-technical-surf-questions-answered"
+  },
+  {
+   "title": "The Drop Knee（The Radius）",
+   "url": "https://www.theradius.uk/blog/the-drop-knee"
+  },
+  {
+   "title": "Beginner's Guide to Longboarding with Taylor Jensen（Firewire）",
+   "url": "https://aus.firewiresurfboards.com/blogs/news/beginners-guide-to-longboarding-with-taylor-jensen"
+  }
+ ]
+}

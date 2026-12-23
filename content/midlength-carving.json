@@ -1,0 +1,97 @@
+{
+ "summary": "Carving（壓板緣轉向）是把板緣深深壓進水裡，畫出乾淨連續的弧線，不靠甩板尾。",
+ "prerequisites": [
+  "弧線浪底轉向（Bottom turn）",
+  "Trim（Trim）"
+ ],
+ "waveConditions": "浪壁長、表面平順而有力的浪最好。浪面很亂時，板緣不容易一直吃水。",
+ "steps": [
+  {
+   "title": "先有速度",
+   "text": "從高線往下累積速度。"
+  },
+  {
+   "title": "看弧線終點",
+   "text": "頭先轉向要去的地方。"
+  },
+  {
+   "title": "倒進去",
+   "text": "蹲低，腳踝、膝蓋、臀部一起往內倒，讓板緣吃水。"
+  },
+  {
+   "title": "撐住",
+   "text": "整段弧線的壓力保持平均，腿穩穩出力。"
+  },
+  {
+   "title": "慢慢放開",
+   "text": "弧線結束時釋放板緣，帶著速度換到另一邊。"
+  }
+ ],
+ "videos": [
+  {
+   "youtubeId": "QA4RxVxLlw4",
+   "title": "Surf Simply's Quick Tips: Trimming vs Carving a Surfboard",
+   "author": "Surf Simply",
+   "note": "Surf Simply 比較 Trim 和 Carving。英文，約 4 分鐘。"
+  },
+  {
+   "youtubeId": "DmyKFNhXUDU",
+   "title": "Get better at carving surfing 3 simple steps",
+   "author": "Mike Raven",
+   "note": "用三個步驟改善 Carving。英文，約 5 分鐘。"
+  },
+  {
+   "youtubeId": "kVHhU5uYJSM",
+   "title": "Devon Howard: How to do a Cutback on a Midlength, A Step-by-Step Guide",
+   "author": "Basis Surf",
+   "note": "Devon Howard 教中尺寸 Cutback。英文，約 7 分鐘。"
+  }
+ ],
+ "mistakes": [
+  {
+   "problem": "速度不夠",
+   "fix": "先加速，否則板子會陷住停下。"
+  },
+  {
+   "problem": "用後腳甩尾",
+   "fix": "改壓整條板緣。"
+  },
+  {
+   "problem": "只有上半身倒",
+   "fix": "從腳踝和膝蓋開始倒。"
+  },
+  {
+   "problem": "壓力忽大忽小",
+   "fix": "用固定的力量走完整段。"
+  },
+  {
+   "problem": "手插水太深",
+   "fix": "手輕輕靠近水面就好。"
+  }
+ ],
+ "landDrills": [
+  "衝浪滑板（Surfskate）：在平整、沒有車的地面，戴安全帽和護具，先用走路的速度練。慢速畫左右相連的大弧線。",
+  "側壓練習：蹲低，慢慢把重量移到腳趾、再到腳跟，各停 3 秒。",
+  "每次只加一樣：先加深板緣，再拉長弧線，最後加上身體傾斜。"
+ ],
+ "mastered": [
+  "後面留下一條乾淨的水線。",
+  "左右換邊順暢。",
+  "板尾不打滑。"
+ ],
+ "differences": [],
+ "sources": [
+  {
+   "title": "Carving: Full-Rail Power Turns（Rapture Surfcamps）",
+   "url": "https://www.rapturecamps.com/learn-to-surf/surf-maneuvers/carving"
+  },
+  {
+   "title": "How to carve on a surfboard（SurferToday）",
+   "url": "https://www.surfertoday.com/surfing/how-to-carve-on-a-surfboard/amp"
+  },
+  {
+   "title": "Devon Howard Breaks Down What Makes a Good Mid-Length Surfboard（The Inertia）",
+   "url": "https://www.theinertia.com/surf/devon-howard-breaks-down-what-makes-a-good-mid-length-surfboard/"
+  }
+ ]
+}

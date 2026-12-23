@@ -1,0 +1,100 @@
+{
+ "summary": "離岸流（Rip current）是一股從岸邊往外海流的水，會把人帶離岸邊。它本身不會把人拉到水底，危險在於逆流硬游而耗盡體力。下水前學會辨認它，被帶走時知道怎麼離開，是衝浪的第一課。",
+ "prerequisites": [],
+ "waveConditions": "新手選有救生員、浪小、底部是沙的海灘。看到警示旗或告示就照做。沒有把握時，就不要下水。離岸流的跡象可能很不明顯，看不出來不代表沒有。",
+ "steps": [
+  {
+   "title": "先在岸上觀察",
+   "text": "找浪不碎的缺口、顏色不同的水道、往外海漂的泡沫或海草。堤防和碼頭旁也常有離岸流。跡象可能很不明顯，看不出來不代表沒有。"
+  },
+  {
+   "title": "別硬拚，抱緊板子",
+   "text": "停止逆流划水，保留體力。衝浪板就是你的浮具，不要丟下它。"
+  },
+  {
+   "title": "往旁邊划",
+   "text": "沿著與海岸平行的方向划，直到離開水流。離岸流通常不寬，到外海也會減弱。"
+  },
+  {
+   "title": "再回岸，回不來就求救",
+   "text": "離開水流後，跟著白浪斜向回岸。如果沒有力氣，就抱板漂浮，面向岸邊揮手、大聲呼救。"
+  }
+ ],
+ "videos": [
+  {
+   "youtubeId": "_V4cnsX2ofg",
+   "title": "How to spot and survive a rip current | RNLI experts explain",
+   "author": "RNLI",
+   "note": "英國皇家救生艇協會（RNLI）專家講解如何辨認離岸流與自救。英文，約 15 分鐘。"
+  },
+  {
+   "youtubeId": "vDknhf1s-FA",
+   "title": "How to Spot a Rip Current | Surf Safety with Bondi Lifeguards",
+   "author": "BondiRescue",
+   "note": "邦代海灘（Bondi）救生員教你從岸上找出離岸流。英文，約 5 分鐘。"
+  },
+  {
+   "youtubeId": "H7JHE3D0W6s",
+   "title": "Navigating Rip Currents",
+   "author": "Surfline",
+   "note": "Surfline 說明如何看出離岸流，以及被帶走時怎麼做。英文，約 3 分鐘。"
+  }
+ ],
+ "mistakes": [
+  {
+   "problem": "逆著水流往岸邊划",
+   "fix": "改成與海岸平行地划，先離開水流再回岸。"
+  },
+  {
+   "problem": "慌張之下丟掉板子",
+   "fix": "抱住板子，它能讓你浮著休息。"
+  },
+  {
+   "problem": "一到海邊就下水",
+   "fix": "先看幾組浪，找出水流、浪區和出入口。"
+  },
+  {
+   "problem": "自己一個人下水",
+   "fix": "找同伴一起，選有救生員的海灘。"
+  },
+  {
+   "problem": "累了還不上岸",
+   "fix": "體力下降前就回岸，留力氣應付意外。"
+  },
+  {
+   "problem": "跳下去救人，自己也受困",
+   "fix": "先找救生員或打緊急電話，再丟會浮的東西給對方。"
+  }
+ ],
+ "landDrills": [
+  "岸上觀察 10 分鐘：指出浪區、缺口和水流方向，再和救生員或當地人核對。",
+  "口訣演練：和同伴輪流說出「冷靜、抱板、側划、斜回、求救」。",
+  "記下緊急電話：在台灣是海巡 118 和消防 119，出國前先查當地號碼。"
+ ],
+ "mastered": [
+  "下水前能指出哪裡可能有離岸流。",
+  "能說出被帶走時的處理順序。",
+  "知道這片海灘的救生員位置和緊急電話。",
+  "會依浪況決定今天不下水。"
+ ],
+ "differences": [
+  {
+   "topic": "要不要利用離岸流出海",
+   "text": "有經驗的衝浪者會借離岸流省力划出去，Rapture Surfcamps 也這樣介紹，但強調要先了解它。新手應先學會避開。"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Rip Current Talking Points（美國國家氣象局）",
+   "url": "https://www.weather.gov/media/safety/rip/Talking_Points.pdf"
+  },
+  {
+   "title": "How to avoid and survive rip currents（SurferToday）",
+   "url": "https://www.surfertoday.com/surfing/how-to-avoid-and-survive-rip-currents/amp"
+  },
+  {
+   "title": "Getting Out the Back: Reaching the Lineup（Rapture Surfcamps）",
+   "url": "https://www.rapturecamps.com/learn-to-surf/paddling/getting-out-the-back"
+  }
+ ]
+}

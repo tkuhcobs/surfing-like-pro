@@ -1,0 +1,106 @@
+{
+ "summary": "Hang five 是走到板頭，把前腳的五根腳趾掛出去。能站住，是因為板尾被浪壓著，而不是只靠平衡。",
+ "prerequisites": [
+  "交叉步（Cross step）",
+  "減速（Stall）"
+ ],
+ "waveConditions": "腰到胸口高、慢慢崩的乾淨浪面，比緩坡再直立一點，但不要太陡太快。前方不能有人。",
+ "steps": [
+  {
+   "title": "先減速",
+   "text": "讓浪追上來、包住板尾，板子才穩。"
+  },
+  {
+   "title": "進入高線",
+   "text": "到浪壁上三分之一，靠近崩浪點。"
+  },
+  {
+   "title": "交叉步往前",
+   "text": "快而輕，走到板頭。"
+  },
+  {
+   "title": "前腳掛出去",
+   "text": "前腳趾勾出板頭，後腳留在後面。上身直、重心略往後，後膝彎。"
+  },
+  {
+   "title": "趁板頭下沉前走回來",
+   "text": "板子變快或板頭往下時，立刻交叉步退回。"
+  }
+ ],
+ "videos": [
+  {
+   "youtubeId": "OhGWwoLwnGE",
+   "title": "HOW TO HANG 5 LIKE A PRO WITH BELLA EBERZ",
+   "author": "T&C Surf Designs",
+   "note": "Bella Eberz 教 Hang five。英文，約 3 分鐘。"
+  },
+  {
+   "youtubeId": "_jZW9AFK_5Q",
+   "title": "Como hacer HANG FIVE  | La Esencia del Longboard",
+   "author": "ONE SURF ACADEMY",
+   "note": "Hang five 的重點。英文，約 4 分鐘。"
+  },
+  {
+   "youtubeId": "lSv6ptnV8kw",
+   "title": "How to Noseride: The 4 Fundamentals Longboarders MUST know! The Sunday Glide #134",
+   "author": "Ben Considine",
+   "note": "Ben Considine 講板頭站立的四個基礎。英文，約 17 分鐘。"
+  }
+ ],
+ "mistakes": [
+  {
+   "problem": "滑步過去",
+   "fix": "用交叉步。"
+  },
+  {
+   "problem": "板尾沒被浪壓住就走",
+   "fix": "先減速，等浪追上來。"
+  },
+  {
+   "problem": "彎腰往前看",
+   "fix": "上身直，用膝蓋吸收。"
+  },
+  {
+   "problem": "在平緩的浪肩走上去",
+   "fix": "留在靠近崩浪點的地方。"
+  },
+  {
+   "problem": "太晚退回",
+   "fix": "感覺板頭下沉就退。"
+  }
+ ],
+ "landDrills": [
+  "沙上數步：畫出板子，數自己幾步到板頭。",
+  "停留練習：陸上做出前腳在前、後膝彎的姿勢，停 10 秒。",
+  "先走到一半：水上先走到板子前三分之一再退回，穩了才到板頭。"
+ ],
+ "mastered": [
+  "腳趾真的掛出去。",
+  "能停留兩秒以上。",
+  "能自己走回來。"
+ ],
+ "differences": [
+  {
+   "topic": "要不要綁腳繩",
+   "text": "走板頭時，腳踝的腳繩容易絆腳，American Surf Magazine 建議改用小腿腳繩。SurferToday 主張不綁，但板子失控會打到人，本站建議有人的地方一定要綁。"
+  }
+ ],
+ "sources": [
+  {
+   "title": "How to Hang Five Like a Professional With Bella Eberz（The Inertia）",
+   "url": "https://www.theinertia.com/surf/how-to-hang-five-like-a-professional-with-bella-eberz/"
+  },
+  {
+   "title": "Pro Tips On How To Noseride On A Longboard（Women + Waves）",
+   "url": "https://womenandwavessociety.com/pro-tips-on-how-to-noseride-on-a-longboard/"
+  },
+  {
+   "title": "The Science of Noseriding（Rise Up Surf Retreats）",
+   "url": "https://www.riseupsurf.com/the-science-of-noseriding/"
+  },
+  {
+   "title": "How to Nose Ride: Guide（American Surf Magazine）",
+   "url": "https://www.americansurfmagazine.com/article/how-to-nose-ride-guide"
+  }
+ ]
+}

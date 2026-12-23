@@ -1,0 +1,107 @@
+{
+ "summary": "空中動作（Air）是利用速度和浪唇的斜坡，讓人和板一起離開浪面再落下。它是專業級動作，落地時膝和腳踝的負擔很大。",
+ "prerequisites": [
+  "Snap（Snap）",
+  "Floater（Floater）",
+  "加速（Pumping）"
+ ],
+ "waveConditions": "需要能累積速度的浪壁，以及像斜坡一樣、將要崩的浪段。水深要夠，前方不能有人。",
+ "steps": [
+  {
+   "title": "全速衝刺",
+   "text": "蹲低加速，提早找到要起飛的浪段。"
+  },
+  {
+   "title": "對準浪唇",
+   "text": "走斜的，不要太垂直，垂直會失去速度。"
+  },
+  {
+   "title": "起跳",
+   "text": "到浪唇時從蹲姿彈起，後腳推板尾，讓板頭抬起。"
+  },
+  {
+   "title": "板貼著腳",
+   "text": "後腿伸展把板子放平，雙膝收向胸口。需要時用手抓板。"
+  },
+  {
+   "title": "看落點",
+   "text": "眼睛找白浪或浪面，白浪比較軟。"
+  },
+  {
+   "title": "蹲低落地",
+   "text": "身體在板子中央上方，雙膝彎曲一起吸收。"
+  }
+ ],
+ "videos": [
+  {
+   "youtubeId": "Td-Lf3sWd4M",
+   "title": "HOW TO DO AN AIR SURFING! (POV Footage + Skate Simulation)",
+   "author": "Surfing With Noz",
+   "note": "Noz 用第一視角和滑板模擬講解正面 Air。英文，約 7 分鐘。"
+  },
+  {
+   "youtubeId": "ByFofeDjqOE",
+   "title": "Surfing 301: Master the Aerial Approach | Pro Tips with Josh Kerr",
+   "author": "SURFER",
+   "note": "Josh Kerr 講解起跳前的接近方式。英文，約 5 分鐘。"
+  },
+  {
+   "youtubeId": "KCAIx1sfCmE",
+   "title": "How to do a Standard Frontside Air with Cory Lopez",
+   "author": "Surfline",
+   "note": "Cory Lopez 示範基本正面 Air。英文，約 3 分鐘。"
+  }
+ ],
+ "mistakes": [
+  {
+   "problem": "速度不夠就跳",
+   "fix": "先把速度衝到最高，否則飛不起來。"
+  },
+  {
+   "problem": "太垂直上浪唇",
+   "fix": "走斜一點。"
+  },
+  {
+   "problem": "空中腿打直",
+   "fix": "膝蓋收起來，板子才會跟著腳。"
+  },
+  {
+   "problem": "落在板子前後端",
+   "fix": "落地時身體對準板子中央。"
+  },
+  {
+   "problem": "直腿落地",
+   "fix": "彎膝吸收。"
+  }
+ ],
+ "landDrills": [
+  "軟墊跳躍：原地跳起、收膝、安靜落地，先做到穩定再增加高度。",
+  "衝浪滑板（Surfskate）：在平整、沒有車的地面，戴安全帽和護具，先用走路的速度練。只練加速和壓縮，不要在硬地上嘗試跳躍，除非有教練和場地。",
+  "看影片找斜坡：練習認出哪一段浪能起飛。"
+ ],
+ "mastered": [
+  "板子完全離開浪面。",
+  "落在板子中央並站穩。",
+  "落地後能繼續滑。"
+ ],
+ "differences": [
+  {
+   "topic": "需要多大的浪",
+   "text": "Ombe 建議用較大、有力的浪；SwimOutlet 說小浪也做得到，但要自己產生更多動作。初學先選有斜坡、但自己有把握跌倒的大小。"
+  }
+ ],
+ "sources": [
+  {
+   "title": "A Guide to Surfing Airs（Ombe）",
+   "url": "https://ombe.co/guides/a-guide-to-surfing-airs"
+  },
+  {
+   "title": "How to Do an Air in Surfing（SwimOutlet）",
+   "url": "https://www.swimoutlet.com/blogs/guides/how-to-do-an-air-in-surfing"
+  },
+  {
+   "title": "Understanding successful and unsuccessful landings of aerial maneuver variations in professional surfing（University of Wollongong）",
+   "url": "https://ro.uow.edu.au/smhpapers/5270"
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "summary": "好的站姿讓你穩、能吸震，也是所有轉向的起點。先找出自己是左腳在前（Regular）還是右腳在前（Goofy），再練習順著白浪直直滑到岸邊。",
+ "prerequisites": [
+  "白浪起乘（Pop-up）"
+ ],
+ "waveConditions": "及腰以下的白浪，前方空曠。能穩穩滑到淺水後，再試小而緩的綠浪。",
+ "steps": [
+  {
+   "title": "腳踩中線",
+   "text": "先請人從背後輕推，先跨出的腳通常就是前腳。雙腳約與肩同寬，腳弓壓在中線。"
+  },
+  {
+   "title": "彎膝蓋",
+   "text": "臀部下沉、上身挺直，後膝微微往內收。不要只彎腰。"
+  },
+  {
+   "title": "手放鬆張開",
+   "text": "雙手各在板子一側，約腰的高度。頭看要去的地方，肩膀和板子會跟上。"
+  },
+  {
+   "title": "前壓加速",
+   "text": "重心往前，板子變快。"
+  },
+  {
+   "title": "後壓減速",
+   "text": "重心往後，板子變慢。不要一直站在板尾。"
+  }
+ ],
+ "videos": [
+  {
+   "youtubeId": "WppStjLb-aM",
+   "title": "10 STANCE Mistakes that are keeping you from progressing",
+   "author": "Barefoot Surf",
+   "note": "Barefoot Surf 整理 10 個站姿錯誤。英文，約 11 分鐘。"
+  },
+  {
+   "youtubeId": "HoVPH2Jr_eQ",
+   "title": "SPEED vs STABILITY (How to Position Your Feet) - SURF TIPS EP 2",
+   "author": "Puro Surf",
+   "note": "Puro Surf 說明腳的位置怎麼影響速度和穩定。英文，約 4 分鐘。"
+  },
+  {
+   "youtubeId": "vQ7Sc7kFA7E",
+   "title": "Surf Your Best Ep. #3: How To Get The Perfect Surf Stance",
+   "author": "Surfline",
+   "note": "Surfline 談怎麼找到適合自己的站姿。英文，約 7 分鐘。"
+  }
+ ],
+ "mistakes": [
+  {
+   "problem": "彎腰翹臀",
+   "fix": "胸口抬起，用膝蓋蹲低。"
+  },
+  {
+   "problem": "兩膝往外張",
+   "fix": "膝蓋朝向彼此，後膝往內收。"
+  },
+  {
+   "problem": "站在板尾",
+   "fix": "往前移，板頭才不會翹起來煞車。"
+  },
+  {
+   "problem": "雙腳太近或太開",
+   "fix": "調回約與肩同寬。"
+  },
+  {
+   "problem": "前膝打直",
+   "fix": "兩膝都保持彎曲。"
+  },
+  {
+   "problem": "低頭看板子",
+   "fix": "看岸上的目標。"
+  }
+ ],
+ "landDrills": [
+  "站姿定格：起乘後停住 10 秒，檢查腳、膝、手、眼睛。",
+  "左右移重心：站姿不變，慢慢壓腳趾、再壓腳跟，各 10 下。",
+  "轉頭帶動：只轉頭，感覺肩膀和臀部跟著轉。"
+ ],
+ "mastered": [
+  "知道自己是 Regular 還是 Goofy。",
+  "能從起乘一路滑到淺水。",
+  "白浪晃動時用膝蓋吸收，不會跌倒。",
+  "能靠前後重心加速和減速。"
+ ],
+ "differences": [
+  {
+   "topic": "重心放前面還是後面",
+   "text": "來源不一致，連 Rapture Surfcamps 自己的兩篇都不同：起乘篇寫前腳約 60%，站姿篇寫後腳約 60%。先從兩腳平均開始，需要加速時往前，需要減速時往後。"
+  },
+  {
+   "topic": "腳的角度",
+   "text": "Rapture 的站姿篇建議約 15 到 30 度，起乘篇則寫約 45 度。以站得穩、膝蓋不卡為準。"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Surf Stance: Regular vs Goofy and Finding Your Natural Position（Rapture Surfcamps）",
+   "url": "https://www.rapturecamps.com/learn-to-surf/surf-fundamentals/stance"
+  },
+  {
+   "title": "The Proper Surfing Stance（Barefoot Surf Travel）",
+   "url": "https://barefootsurftravel.com/?p=8047"
+  },
+  {
+   "title": "How to Pop Up on a Surfboard（Rapture Surfcamps）",
+   "url": "https://www.rapturecamps.com/learn-to-surf/surf-fundamentals/pop-up"
+  }
+ ]
+}

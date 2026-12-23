@@ -1,0 +1,263 @@
+{
+  "summary": "浪底轉向（Bottom Turn）是從浪面衝下來後，在浪底壓住板緣、把下衝的速度轉成往上力量的弧線轉彎。浪頂轉向、Cutback、Snap 都從它開始，弧線畫得好不好，直接決定下一個動作有沒有速度和角度。",
+  "prerequisites": [
+    "綠浪起乘（Green wave take-off）",
+    "沿浪壁滑行（Trimming down the line）",
+    "加速（Pumping）"
+  ],
+  "waveConditions": "先找浪面乾淨、浪肩會持續延伸的浪，在小而緩的綠浪練習，穩定後再到胸口高度。浪肩較緩時，畫斜向、較大的弧線；浪壁陡而有力時，才適合深入浪底、角度更垂直的轉向。整排同時蓋下來的浪（Closeout）不適合練習。",
+  "steps": [
+    {
+      "title": "帶著速度下浪",
+      "text": "在靠近浪峰的位置起乘，順著浪面往下滑。雙腳站穩，膝蓋保持彎曲來吸收落差。沒有速度，後面的弧線就撐不起來。"
+    },
+    {
+      "title": "在浪底壓低身體（Compress）",
+      "text": "接近浪底的過渡區時，臀部下沉、雙膝深彎，後膝微微往內收。用腿蹲低，不要只彎腰。"
+    },
+    {
+      "title": "先看目標",
+      "text": "轉頭看向浪壁上你想去的位置，例如浪唇或浪肩，不要看板頭或浪底。視線先到，前肩跟著打開，身體和板子才會跟上。"
+    },
+    {
+      "title": "壓進內側板緣（Rail）",
+      "text": "正面（Frontside）用腳趾和前腳掌施壓，背面（Backside）用腳跟施壓，讓靠浪那一側的板緣吃水。開始時雙腳重量大致平均，壓力要漸進，不要突然猛踩。"
+    },
+    {
+      "title": "後腳加壓，撐住弧線",
+      "text": "板子開始往上轉後，把壓力加到後腳，臀部和胸口一起轉向目標。維持低姿勢把弧線畫完，不要急著站起來。壓力和旋轉越多，弧線越小、越垂直。"
+    },
+    {
+      "title": "往上伸展（Extend）",
+      "text": "板子爬上浪面時，雙腿逐漸伸直，釋放板緣的壓力，把速度帶到浪面上方，接浪頂轉向或 Cutback。"
+    }
+  ],
+  "videos": [
+    {
+      "youtubeId": "IEmH9lRgPsU",
+      "title": "Surfing 201: HOW TO Bottom Turn Like a Pro | Step-by-Step Instructions",
+      "author": "SURFER",
+      "note": "職業選手 Josh Kerr 分步驟示範浪底轉向。英文，約 5 分鐘。"
+    },
+    {
+      "youtubeId": "YqSd25kAPr0",
+      "title": "How to perfect your bottom turn on a surfboard. (5 Key Techniques)",
+      "author": "Surf Progression Techniques",
+      "note": "把浪底轉向整理成 5 個技術重點。英文，約 4 分鐘。"
+    },
+    {
+      "youtubeId": "lqvWlWWrAAg",
+      "title": "HOW TO DO A BACKSIDE BOTTOM TURN. (4 Key Techniques)",
+      "author": "Surf Progression Techniques",
+      "note": "專講背面（背對浪壁）浪底轉向的 4 個技術重點。英文，約 6 分鐘。"
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "還沒到浪底就轉",
+      "fix": "先滑到浪底的過渡區再壓板緣。太早轉，下衝的速度還沒累積起來。"
+    },
+    {
+      "problem": "衝到浪前方太遠才轉",
+      "fix": "提早看好要轉上去的位置，一進入過渡區就開始轉，不要滑到前方平水區。"
+    },
+    {
+      "problem": "站太高，或太晚才蹲",
+      "fix": "下浪途中就開始彎膝，到浪底時已經是最低的姿勢。"
+    },
+    {
+      "problem": "只彎腰，板緣沒有吃水",
+      "fix": "胸口抬起，用膝蓋和臀部下沉，再從腳掌施壓。只靠上半身傾斜，容易讓板緣浮起、板尾打滑。"
+    },
+    {
+      "problem": "眼睛看板頭或浪底",
+      "fix": "壓板緣之前先轉頭，全程盯著浪壁上的目標。"
+    },
+    {
+      "problem": "太早站起來",
+      "fix": "等板子已經往浪面上爬，再慢慢伸直雙腿。"
+    },
+    {
+      "problem": "前腳壓太重，板頭或板緣插水",
+      "fix": "進彎時雙腳重量平均，往上轉時把壓力移到後腳。"
+    },
+    {
+      "problem": "在平緩的浪肩轉得太垂直",
+      "fix": "改畫較斜、較大的弧線。浪沒有足夠力量把你送回來時，很容易從浪背衝出去。"
+    }
+  ],
+  "landDrills": [
+    "深蹲定格：穿上衝浪時的裝備，擺出站姿下蹲，雙膝彎曲、胸口抬起，確認自己在陸地上蹲得到需要的低度。",
+    "視線帶動：在地上選一個代表浪唇的目標，依「蹲低、轉頭、開肩、轉臀、伸展」的順序慢慢做，正面和背面都練。",
+    "衝浪滑板（Surfskate）弧線：在平整、沒有車輛的地面，戴上安全帽和護具，先用走路的速度練。暖身 3 分鐘，正面轉彎 7 分鐘，背面轉彎 7 分鐘，最後 3 分鐘連續交替。",
+    "下水單一目標：挑三道浪，只專心做一個又低又長的浪底轉向，不急著接下一個動作。"
+  ],
+  "mastered": [
+    "能自己決定在浪底的哪個位置開始轉，而不是被浪推著轉。",
+    "轉完往上爬時仍有速度，能到達原本看的位置。",
+    "弧線連續順暢，板尾不打滑，中途不用重新調整。",
+    "能依浪壁陡緩，選擇斜長或較垂直的弧線。",
+    "正面和背面都做得到，並能接上一個浪頂動作。"
+  ],
+  "differences": [
+    {
+      "topic": "後手要不要碰水",
+      "text": "Barefoot Surf Travel 建議後手伸向浪面，幫助傾斜和轉向；Rapture Surfcamps 則認為拖手會增加阻力，雙手應離開水面。初學時可先不拖手，專心把腿蹲低。"
+    },
+    {
+      "topic": "背面轉向時看哪一邊",
+      "text": "Barefoot Surf Travel 建議越過前肩看浪；Rapture Surfcamps 則寫越過後肩。共同重點是頭要先轉向浪面上的目標。"
+    },
+    {
+      "topic": "多晚才轉",
+      "text": "SurferToday 建議在不失速的前提下盡量延後；Rapture Surfcamps 建議進入浪底過渡區就開始壓板緣，並依前方浪況提早或稍晚。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "How To Do a Proper Bottom Turn（Barefoot Surf Travel）",
+      "url": "https://barefootsurftravel.com/?p=9673"
+    },
+    {
+      "title": "Bottom Turn: The Foundation of Every Maneuver（Rapture Surfcamps）",
+      "url": "https://www.rapturecamps.com/learn-to-surf/surf-maneuvers/bottom-turn"
+    },
+    {
+      "title": "The Bottom Turn: Where Speed Comes From（Seabreeze）",
+      "url": "https://www.seabreeze.com.au/Articles/Surfing/The-Bottom-Turn-Where-Speed-Comes-From"
+    },
+    {
+      "title": "5 common mistakes surfers make with their bottom turn（The Inertia）",
+      "url": "https://www.theinertia.com/surf/5-common-mistakes-surfers-make-with-their-bottom-turn/"
+    },
+    {
+      "title": "How to do a bottom turn in surfing（SurferToday）",
+      "url": "https://www.surfertoday.com/surfing/how-to-do-a-bottom-turn-in-surfing/amp"
+    },
+    {
+      "title": "Bottom Turn Surfing（Ombe）",
+      "url": "https://ombe.co/guides/bottom-turn-surfing"
+    },
+    {
+      "title": "How to Bottom Turn on a Surfskate（Rapture Surfcamps）",
+      "url": "https://www.rapturecamps.com/learn-to-surf/surfskate-training/bottom-turn-surfskate"
+    }
+  ],
+  "short": "把下衝的速度，轉成往上的弧線。",
+  "visual": {
+    "steps": [
+      [
+        "衝下去",
+        "速度就是力量"
+      ],
+      [
+        "蹲低",
+        "彎膝蓋，不是彎腰"
+      ],
+      [
+        "看目標",
+        "頭先轉，身體才跟上"
+      ],
+      [
+        "壓板緣",
+        "腳趾側吃水，兩腳平均"
+      ],
+      [
+        "後腳加壓",
+        "撐住弧線，別急著站"
+      ],
+      [
+        "伸展",
+        "腿伸直，把速度帶上去"
+      ]
+    ],
+    "waves": [
+      [
+        "small",
+        "先練這種",
+        "小而緩"
+      ],
+      [
+        "chest",
+        "再到這種",
+        "胸口高"
+      ],
+      [
+        "closeout",
+        "別選這種",
+        "整排蓋下來"
+      ]
+    ],
+    "mistakes": [
+      [
+        "early",
+        "太早轉",
+        "滑到浪底才轉"
+      ],
+      [
+        "far",
+        "衝太遠",
+        "一到浪底就轉"
+      ],
+      [
+        "tall",
+        "站太高",
+        "下浪時就蹲低"
+      ],
+      [
+        "waist",
+        "只彎腰",
+        "彎膝，胸口抬起"
+      ],
+      [
+        "lookdown",
+        "低頭看板",
+        "看浪壁上的目標"
+      ],
+      [
+        "front",
+        "前腳太重",
+        "兩腳平均，再移後腳"
+      ]
+    ],
+    "drills": [
+      [
+        "squat",
+        "深蹲定格",
+        "蹲低再站起"
+      ],
+      [
+        "look",
+        "視線帶動",
+        "蹲、看、轉、伸展"
+      ],
+      [
+        "skate",
+        "滑板畫弧",
+        "平地慢速，戴護具"
+      ]
+    ],
+    "mastered": [
+      [
+        "where",
+        "自己決定在哪裡轉"
+      ],
+      [
+        "speed",
+        "轉完還有速度"
+      ],
+      [
+        "smooth",
+        "弧線不中斷"
+      ],
+      [
+        "choose",
+        "弧線可大可小"
+      ],
+      [
+        "both",
+        "正面背面都會"
+      ]
+    ]
+  }
+}

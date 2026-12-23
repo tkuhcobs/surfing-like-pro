@@ -1,0 +1,93 @@
+{
+ "summary": "Cutback（切回轉向）是滑到太前面、浪變沒力時，畫一道弧線回到崩浪點附近的有力區。",
+ "prerequisites": [
+  "浪頂轉向（Top turn）",
+  "浪底轉向（Bottom turn）"
+ ],
+ "waveConditions": "前方浪肩變平、你跑到浪的前面時使用。浪正陡、正有力時不用切回，繼續往前。",
+ "steps": [
+  {
+   "title": "衝到浪肩",
+   "text": "保留足夠的速度，必要時先加速一兩下。"
+  },
+  {
+   "title": "看回白浪",
+   "text": "頭先轉向白浪，前肩跟著轉。"
+  },
+  {
+   "title": "壓住外側",
+   "text": "正面壓腳跟側，背面壓腳趾側，壓力穩定，弧線不要急。"
+  },
+  {
+   "title": "對著白浪",
+   "text": "保持蹲低，一路轉到板頭指回崩浪點。"
+  },
+  {
+   "title": "再轉回來",
+   "text": "重心往前，換板緣，把板頭轉回前進方向。"
+  }
+ ],
+ "videos": [
+  {
+   "youtubeId": "PxFHl-4r3p0",
+   "title": "How to do a Cutback Surfing! (POV Footage + Skate Simulation)",
+   "author": "Surfing With Noz",
+   "note": "Noz 用第一視角和滑板模擬講解。英文，約 6 分鐘。"
+  },
+  {
+   "youtubeId": "TmiotynMuvc",
+   "title": "How to do a Cutback with Taylor Knox",
+   "author": "Surfline",
+   "note": "Taylor Knox 示範他的招牌動作。英文，約 3 分鐘。"
+  },
+  {
+   "youtubeId": "JytkE4cyXCo",
+   "title": "How to do the perfect cutback | SURF TUTORIAL",
+   "author": "Kale Brock (Kale Brock)",
+   "note": "Kale Brock 的完整教學。英文，約 8 分鐘。"
+  }
+ ],
+ "mistakes": [
+  {
+   "problem": "速度不夠就轉",
+   "fix": "先加速，否則會在半路停下來。"
+  },
+  {
+   "problem": "只轉 90 度",
+   "fix": "眼睛一路看著白浪，身體跟著轉到底。"
+  },
+  {
+   "problem": "板子平平地轉",
+   "fix": "壓住板緣，不要用滑的。"
+  },
+  {
+   "problem": "壓太重，板緣卡住",
+   "fix": "用中等而穩定的壓力。"
+  },
+  {
+   "problem": "轉到一半站直",
+   "fix": "全程蹲低。"
+  }
+ ],
+ "landDrills": [
+  "回頭看：陸上站姿，頭和前肩轉向身後的目標，停 2 秒再轉回。",
+  "衝浪滑板（Surfskate）：在平整、沒有車的地面，戴安全帽和護具，先用走路的速度練。畫大大的 S 形。",
+  "每道浪都切回：整節只練 Cutback，速度一掉就轉。"
+ ],
+ "mastered": [
+  "能回到崩浪點附近。",
+  "弧線從頭到尾連續。",
+  "轉回來後還能繼續滑。"
+ ],
+ "differences": [],
+ "sources": [
+  {
+   "title": "Cutback: Returning to the Power Source（Rapture Surfcamps）",
+   "url": "https://www.rapturecamps.com/learn-to-surf/surf-maneuvers/cutback"
+  },
+  {
+   "title": "How to do a full roundhouse cutback（SurferToday）",
+   "url": "https://www.surfertoday.com/surfing/how-to-do-a-full-roundhouse-cutback/amp"
+  }
+ ]
+}

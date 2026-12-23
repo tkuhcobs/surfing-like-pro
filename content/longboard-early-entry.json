@@ -1,0 +1,102 @@
+{
+ "summary": "長板划得快、浮力大，浪一隆起就能滑進去。早進浪代表更多時間站好，也代表你要更懂得讓浪。",
+ "prerequisites": [
+  "烏龜翻（Turtle roll）",
+  "白浪起乘（共通基礎）"
+ ],
+ "waveConditions": "緩而長的浪最適合。很陡、直接蓋下來的浪，板頭容易插水。",
+ "steps": [
+  {
+   "title": "坐在外面一點",
+   "text": "在浪開始隆起的地方等。長板抓浪容易，記得輪流。"
+  },
+  {
+   "title": "提早划",
+   "text": "划得長而穩，讓長板先有速度。"
+  },
+  {
+   "title": "下巴靠近板",
+   "text": "板尾抬起時頭壓低，讓板先滑，再多划幾下。"
+  },
+  {
+   "title": "慢慢站起",
+   "text": "板子自己滑了再站，一次到位。"
+  },
+  {
+   "title": "馬上選邊",
+   "text": "看浪肩，往那邊走。"
+  }
+ ],
+ "videos": [
+  {
+   "youtubeId": "knoHVJHkrDw",
+   "title": "How to catch a wave on a longboard - With Bella Eberz",
+   "author": "T&C Surf Designs",
+   "note": "Bella Eberz 示範長板抓浪。英文，約 5 分鐘。"
+  },
+  {
+   "youtubeId": "NVj9muvnuGk",
+   "title": "The 3 Longboard Takeoffs YOU MUST KNOW",
+   "author": "Longboard Sessions",
+   "note": "長板必學的三種起乘。英文，約 8 分鐘。"
+  },
+  {
+   "youtubeId": "3tNbUJBKiUI",
+   "title": "Catch Small Waves | Beginner Longboard Surfing Tips",
+   "author": "Kaia Berve",
+   "note": "小浪怎麼用長板抓。英文，約 3 分鐘。"
+  }
+ ],
+ "mistakes": [
+  {
+   "problem": "趴太後面，抓不到",
+   "fix": "往前挪，板頭離水面約 2 到 3 公分。"
+  },
+  {
+   "problem": "趴太前面，板頭插水",
+   "fix": "往後一點，浪變陡時抬胸。"
+  },
+  {
+   "problem": "板子還沒滑就站",
+   "fix": "等感覺板子自己往前。"
+  },
+  {
+   "problem": "坐在外面每道都抓",
+   "fix": "輪流。"
+  },
+  {
+   "problem": "站起來才想方向",
+   "fix": "划的時候就選好。"
+  }
+ ],
+ "landDrills": [
+  "長划水：每一下推到臀部，數同一段距離要幾下。",
+  "沙灘起乘：看著側前方起乘，左右各 10 下。",
+  "看隆起：岸上指出哪道浪開始隆起。"
+ ],
+ "mastered": [
+  "浪還沒陡就站好。",
+  "划不多下就能抓到。",
+  "站起來很從容。"
+ ],
+ "differences": [
+  {
+   "topic": "趴的時候頭要高還是低",
+   "text": "抓浪的瞬間，Barefoot Surf Travel 建議頭低、重心往前，才黏得住浪；浪很陡時，Rapture Surfcamps 則建議抬胸防插水。依浪的陡度決定。"
+  }
+ ],
+ "sources": [
+  {
+   "title": "How to Find & Catch Unbroken Waves（Barefoot Surf Travel）",
+   "url": "https://barefootsurftravel.com/?p=6712"
+  },
+  {
+   "title": "How to Catch Unbroken (Green) Waves（Rapture Surfcamps）",
+   "url": "https://www.rapturecamps.com/learn-to-surf/wave-knowledge/catching-unbroken-waves"
+  },
+  {
+   "title": "How to paddle a longboard（SurferToday）",
+   "url": "https://www.surfertoday.com/surfing/14404-how-to-paddle-a-longboard"
+  }
+ ]
+}

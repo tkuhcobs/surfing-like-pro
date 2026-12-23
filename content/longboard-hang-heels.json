@@ -1,0 +1,95 @@
+{
+ "summary": "Hang heels 是在板頭轉過身，背對前進方向，把腳跟掛在板頭外。它通常接在 Hang ten 之後，非常困難。",
+ "prerequisites": [
+  "Hang ten（Hang ten）"
+ ],
+ "waveConditions": "只在熟悉、浪緩、水夠深、周圍沒有人的浪上試。你會背對前方，看不到前面的人。",
+ "steps": [
+  {
+   "title": "先做到 Hang ten",
+   "text": "停得穩、走得回來，再試轉身。先確認前方淨空。"
+  },
+  {
+   "title": "轉動雙腳",
+   "text": "小步轉半圈，動作快而輕。"
+  },
+  {
+   "title": "腳跟掛出去",
+   "text": "背對板頭，一隻或兩隻腳跟掛在外面。"
+  },
+  {
+   "title": "身體往板尾靠",
+   "text": "膝蓋彎、重心留在板子上，不要往外倒。"
+  },
+  {
+   "title": "轉回來",
+   "text": "在板頭下沉之前轉身，交叉步走回。"
+  }
+ ],
+ "videos": [
+  {
+   "youtubeId": "DIepd4dEVeY",
+   "title": "Samuel Crookshanks : Hanging Heels | Longboarder Magazine",
+   "author": "Longboarder Magazine",
+   "note": "長板好手 Samuel Crookshanks 的 Hang heels 專題。英文，約 9 分鐘。"
+  },
+  {
+   "youtubeId": "lSv6ptnV8kw",
+   "title": "How to Noseride: The 4 Fundamentals Longboarders MUST know! The Sunday Glide #134",
+   "author": "Ben Considine",
+   "note": "先打好板頭站立的四個基礎。英文，約 17 分鐘。"
+  }
+ ],
+ "mistakes": [
+  {
+   "problem": "身體往板頭外倒",
+   "fix": "重心往板尾靠，膝蓋彎。"
+  },
+  {
+   "problem": "板尾沒被浪壓住",
+   "fix": "先減速，站穩 Hang ten 再轉。"
+  },
+  {
+   "problem": "轉身太大動作",
+   "fix": "小步、安靜地轉。"
+  },
+  {
+   "problem": "沒看前面就轉",
+   "fix": "轉之前先確認前方沒有人。"
+  },
+  {
+   "problem": "撐太久",
+   "fix": "在板頭下沉前就轉回來。"
+  }
+ ],
+ "landDrills": [
+  "草地上拆掉尾舵，在板頭小步轉身再轉回，10 次。",
+  "並腳轉身：兩腳並排，小步轉半圈，不看腳。",
+  "先在水上連續穩定完成 Hang ten，再加轉身。"
+ ],
+ "mastered": [
+  "已能穩定 Hang ten。",
+  "轉身時板子不晃。",
+  "能轉回來走回去。"
+ ],
+ "differences": [
+  {
+   "topic": "這一頁的步驟",
+   "text": "詳細的教學資料很少。Encyclopedia of Surfing 只說明它是 Hang ten 後快速轉半圈；重心和退回的說明，是依板頭站立的原理整理。請把它當參考，最好有教練在旁。"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Hang heels（Encyclopedia of Surfing）",
+   "url": "https://www.eos.surf/encyclopedia/heels-over"
+  },
+  {
+   "title": "How to Nose Ride: Guide（American Surf Magazine）",
+   "url": "https://www.americansurfmagazine.com/article/how-to-nose-ride-guide"
+  },
+  {
+   "title": "The Science of Noseriding（Rise Up Surf Retreats）",
+   "url": "https://www.riseupsurf.com/the-science-of-noseriding/"
+  }
+ ]
+}

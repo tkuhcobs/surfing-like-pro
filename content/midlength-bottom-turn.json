@@ -1,0 +1,105 @@
+{
+ "summary": "中尺寸板的板緣長，浪底轉向的弧線要畫得更長、更圓。不要當短板來急轉。",
+ "prerequisites": [
+  "Trim（Trim）"
+ ],
+ "waveConditions": "浪壁開闊、不太急的浪。先在小浪練大弧線，再到胸口高度。",
+ "steps": [
+  {
+   "title": "斜著下浪",
+   "text": "不要直衝到浪底最前面，留在有浪力的地方。"
+  },
+  {
+   "title": "早一點壓",
+   "text": "板子長、反應慢，要比短板更早開始轉。"
+  },
+  {
+   "title": "整條板緣吃水",
+   "text": "蹲低，用腳趾（正面）或腳跟（背面）穩穩壓下去，重量不要全放後腳。"
+  },
+  {
+   "title": "維持壓力",
+   "text": "眼睛看高線上的目標，讓弧線自己走完。"
+  },
+  {
+   "title": "伸展上去",
+   "text": "板子往上時慢慢伸展，回到高線。"
+  }
+ ],
+ "videos": [
+  {
+   "youtubeId": "jqHuJKTjPyo",
+   "title": "How To Turn A Mid Length Better - Reducing The Rail Line",
+   "author": "HODI .tv",
+   "note": "中尺寸怎麼轉得更好：減少吃水的板緣長度。英文，約 1 分鐘。"
+  },
+  {
+   "youtubeId": "OAy2LQ2Ii34",
+   "title": "How to surf mid-lengths (and longer surfboards) | SURF LESSON",
+   "author": "Kale Brock (Kale Brock)",
+   "note": "Kale Brock 的中尺寸完整課程。英文，約 24 分鐘。"
+  },
+  {
+   "youtubeId": "IEmH9lRgPsU",
+   "title": "Surfing 201: HOW TO Bottom Turn Like a Pro | Step-by-Step Instructions",
+   "author": "SURFER",
+   "note": "浪底轉向的共通步驟（短板示範）。英文，約 5 分鐘。"
+  }
+ ],
+ "mistakes": [
+  {
+   "problem": "猛踩板尾急轉",
+   "fix": "壓住板緣，畫大弧線。"
+  },
+  {
+   "problem": "太晚開始",
+   "fix": "下浪到一半就準備。"
+  },
+  {
+   "problem": "站著轉",
+   "fix": "先蹲低再壓。"
+  },
+  {
+   "problem": "看板頭",
+   "fix": "看高線上的目標。"
+  },
+  {
+   "problem": "轉太用力，速度沒了",
+   "fix": "改成較緩的弧線。"
+  }
+ ],
+ "landDrills": [
+  "衝浪滑板（Surfskate）：在平整、沒有車的地面，戴安全帽和護具，先用走路的速度練。畫又大又圓的弧線。",
+  "視線練習：蹲低、轉頭看高處的目標，再轉肩。",
+  "一道浪只做一個長弧線，看上來後還剩多少速度。"
+ ],
+ "mastered": [
+  "弧線又長又圓。",
+  "轉完速度還在。",
+  "能直接回到高線。"
+ ],
+ "differences": [
+  {
+   "topic": "腳要不要移動",
+   "text": "Wavelength 描述 Devon Howard 會在浪底轉向前把後腳往前踏，轉完再退回。這是進階做法，先用固定站位把弧線畫穩。"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Bottom Turn: The Foundation of Every Maneuver（Rapture Surfcamps）",
+   "url": "https://www.rapturecamps.com/learn-to-surf/surf-maneuvers/bottom-turn"
+  },
+  {
+   "title": "How To Do a Proper Bottom Turn（Barefoot Surf Travel）",
+   "url": "https://barefootsurftravel.com/?p=9673"
+  },
+  {
+   "title": "An upshifter's guide to getting the most out of a bigger rig（Wavelength）",
+   "url": "https://wavelengthmag.com/?p=50196"
+  },
+  {
+   "title": "Devon Howard Breaks Down What Makes a Good Mid-Length Surfboard（The Inertia）",
+   "url": "https://www.theinertia.com/surf/devon-howard-breaks-down-what-makes-a-good-mid-length-surfboard/"
+  }
+ ]
+}

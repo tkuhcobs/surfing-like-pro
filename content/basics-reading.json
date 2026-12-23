@@ -1,0 +1,86 @@
+{
+ "summary": "看浪就是預測一道浪會在哪裡先碎、往哪邊碎、值不值得划。看懂浪峰（Peak）和浪肩（Shoulder），就能少划很多冤枉路。",
+ "prerequisites": [
+  "安全與離岸流（Safety）",
+  "浪權禮儀（Etiquette）"
+ ],
+ "waveConditions": "最適合練習的是有明顯高點、旁邊有長長斜坡的浪。整條浪同時蓋下來的 Closeout 沒有浪肩，很難騎。",
+ "steps": [
+  {
+   "title": "看遠方",
+   "text": "浪通常一組一組來，常見是 3 到 7 道。先在岸上看三組，記下道數和間隔。"
+  },
+  {
+   "title": "找最高點",
+   "text": "整道浪最高、最陡的地方是浪峰，浪從這裡先崩。浪頂平平一直線、沒有高點的浪，通常會整排蓋下來。"
+  },
+  {
+   "title": "看方向",
+   "text": "從浪峰往旁邊延伸、還沒崩的斜面是浪肩。以衝浪者面向岸邊為準，往右手邊崩是右浪，往左手邊崩是左浪。"
+  },
+  {
+   "title": "移到位置",
+   "text": "用岸上固定的東西當記號，趁兩組浪之間的空檔，移到浪開始隆起的地方。"
+  }
+ ],
+ "videos": [
+  {
+   "youtubeId": "l6iz_hMM3q4",
+   "title": "Watch THIS To Read ANY Wave With 1 Glance - Beginner Surfer Tips",
+   "author": "Hydro Mind",
+   "note": "教你快速判斷一道浪。英文，約 5 分鐘。"
+  },
+  {
+   "youtubeId": "FaHjW6qUFCI",
+   "title": "Copy THIS Method to Read ANY Wave - Beginner / Intermediate Surf Tips",
+   "author": "Ryan Hakawati",
+   "note": "給新手到中階的看浪方法。英文，約 6 分鐘。"
+  },
+  {
+   "youtubeId": "XgO0gksO7NE",
+   "title": "How to Read the Surf Forecast (Everything You NEED to Know)",
+   "author": "Dan Harmon",
+   "note": "出門前怎麼看浪況預報。英文，約 10 分鐘。"
+  }
+ ],
+ "mistakes": [
+  {
+   "problem": "每道浪都划",
+   "fix": "只划有浪峰、有浪肩的浪，省下體力。"
+  },
+  {
+   "problem": "坐得太靠岸",
+   "fix": "往外移到綠浪開始隆起的位置。"
+  },
+  {
+   "problem": "背對大海",
+   "fix": "面向外海，隨時看左右兩側。"
+  },
+  {
+   "problem": "從岸上看就把左右說反",
+   "fix": "左右以衝浪者面向岸邊的方向為準。"
+  },
+  {
+   "problem": "一組浪來時被困在浪區",
+   "fix": "先數浪，利用空檔移動。"
+  }
+ ],
+ "landDrills": [
+  "岸上看浪 15 分鐘：看三組浪，數道數、記間隔，說出每道的浪峰和方向。",
+  "先猜再看：浪碎之前說出左、右或 Closeout，記下命中率。",
+  "衝浪筆記：每次記下浪高、風、潮汐和感覺，慢慢看出規律。"
+ ],
+ "mastered": [
+  "浪碎之前能說出左、右或 Closeout，五道對四道。",
+  "能指出浪峰和浪肩。",
+  "知道一組大約幾道、間隔多久。",
+  "會放掉不值得划的浪。"
+ ],
+ "differences": [],
+ "sources": [
+  {
+   "title": "How to Read Waves: A Surfer's Guide to the Ocean（Rapture Surfcamps）",
+   "url": "https://www.rapturecamps.com/learn-to-surf/wave-knowledge/reading-waves"
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "summary": "Floater（浪頂漂滑）是在前方浪段要崩下來時，從浪唇上面滑過去，再落回浪面。",
+ "prerequisites": [
+  "浪頂轉向（Top turn）",
+  "加速（Pumping）"
+ ],
+ "waveConditions": "先用及腰以下的小浪，找前方有一小段先崩的地方。浪大、水淺時落差大，不適合練習。",
+ "steps": [
+  {
+   "title": "看到浪段要崩",
+   "text": "浪唇變厚、前面一段要一起崩時，提早加速。"
+  },
+  {
+   "title": "往上走",
+   "text": "用較平的浪底轉向斜斜往上，不要垂直衝。"
+  },
+  {
+   "title": "放輕身體",
+   "text": "到浪唇時手往前上方帶，讓板子平貼在浪頂。"
+  },
+  {
+   "title": "往前滑過",
+   "text": "蹲低、重心在中間，看著要落下的地方。上面不能轉彎，也不能加速。"
+  },
+  {
+   "title": "蹲低落下",
+   "text": "頭和肩膀先轉向岸邊，膝蓋深彎吸收落差。"
+  }
+ ],
+ "videos": [
+  {
+   "youtubeId": "SxZ2i22lxiY",
+   "title": "How to do a Floater with CJ Hobgood",
+   "author": "Surfline",
+   "note": "世界冠軍 CJ Hobgood 講解 Floater。英文，約 3 分鐘。"
+  },
+  {
+   "youtubeId": "VO7QJpoef20",
+   "title": "WSL Surf 101: The Floater",
+   "author": "World Surf League",
+   "note": "WSL 的動作解說。英文，約 3 分鐘。"
+  },
+  {
+   "youtubeId": "PBxwluFPc48",
+   "title": "The Floater - Tips Step by Step",
+   "author": "Barefoot Surf",
+   "note": "Barefoot Surf 的步驟重點。英文，約 1 分鐘。"
+  }
+ ],
+ "mistakes": [
+  {
+   "problem": "速度不夠",
+   "fix": "先加速，否則會卡在浪唇上。"
+  },
+  {
+   "problem": "角度太垂直",
+   "fix": "走斜一點，太直會從浪背飛出去。"
+  },
+  {
+   "problem": "太低又太晚",
+   "fix": "提早往上，否則浪唇會直接打下來。"
+  },
+  {
+   "problem": "在上面站直",
+   "fix": "保持蹲低。"
+  },
+  {
+   "problem": "落下時腿打直",
+   "fix": "膝蓋深彎。"
+  }
+ ],
+ "landDrills": [
+  "落地吸震：在軟墊上從矮處跳下，膝蓋彎曲、安靜落地，10 下。膝或踝不舒服就停。",
+  "小浪練習：專找小小一段崩浪，輕輕滑上去、蹲低下來。",
+  "拍影片：看自己的上浪角度是不是太直。"
+ ],
+ "mastered": [
+  "能滑過整段崩浪。",
+  "落下後站得穩。",
+  "還能接一個浪底轉向。"
+ ],
+ "differences": [],
+ "sources": [
+  {
+   "title": "Floater: Riding Over Crumbling Sections（Rapture Surfcamps）",
+   "url": "https://www.rapturecamps.com/learn-to-surf/surf-maneuvers/floater"
+  },
+  {
+   "title": "How to do a Floater（Barefoot Surf Travel）",
+   "url": "https://barefootsurftravel.com/?p=9815"
+  }
+ ]
+}

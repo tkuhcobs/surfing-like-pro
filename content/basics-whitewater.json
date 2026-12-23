@@ -1,0 +1,102 @@
+{
+ "summary": "起乘（Pop-up）是從趴著變成站著的一個連貫動作。先在白浪區練，因為白浪已經碎了，會穩穩把你往岸邊推。",
+ "prerequisites": [
+  "趴板划水（Paddling）"
+ ],
+ "waveConditions": "選及腰以下、已經碎掉的白浪，水深約到腰部，底部是沙。前方要沒有人。",
+ "steps": [
+  {
+   "title": "划到有速度",
+   "text": "趴好往岸邊划，感覺板子被白浪推著加速，就停止划水。"
+  },
+  {
+   "title": "手放胸口旁，推起上半身",
+   "text": "雙手平放在下肋骨兩側的板面，手臂伸直，眼睛看岸上。"
+  },
+  {
+   "title": "收腳",
+   "text": "後腳橫踩在板尾附近，前腳落在兩手之間的中線上。"
+  },
+  {
+   "title": "蹲低站穩",
+   "text": "手離開板面，膝蓋彎曲，看著岸上的目標。"
+  }
+ ],
+ "videos": [
+  {
+   "youtubeId": "KCLWvAcPcPk",
+   "title": "How to Pop Up on a Surfboard | Beginner Take Off Technique",
+   "author": "Barefoot Surf",
+   "note": "Barefoot Surf 的新手分解起乘。英文，約 4 分鐘。"
+  },
+  {
+   "youtubeId": "zfuwLErA4vo",
+   "title": "How to Pop Up on a Surfboard — Stand Up every Time (ISA Coach Guide)",
+   "author": "Rapturecamps",
+   "note": "Rapture 教練示範手腳位置。英文，約 2 分鐘。"
+  },
+  {
+   "youtubeId": "9rz-ucDwjVU",
+   "title": "How to Pop Up like Advanced Surfers - The Standard Take Off | How to Surf",
+   "author": "Barefoot Surf",
+   "note": "進一步的標準起乘。英文，約 5 分鐘。"
+  }
+ ],
+ "mistakes": [
+  {
+   "problem": "先跪再站",
+   "fix": "在陸地練到能直接落在腳上。"
+  },
+  {
+   "problem": "抓住板緣",
+   "fix": "手掌平放在板面。"
+  },
+  {
+   "problem": "低頭看腳",
+   "fix": "盯著岸上的固定目標。"
+  },
+  {
+   "problem": "雙腳太近",
+   "fix": "落下時約與肩同寬。"
+  },
+  {
+   "problem": "太晚起來",
+   "fix": "板子一被浪推著加速就起身。"
+  },
+  {
+   "problem": "膝蓋打直",
+   "fix": "站起後保持彎曲，像避震器。"
+  }
+ ],
+ "landDrills": [
+  "陸上起乘：在沙灘或軟墊上做 20 下，每下落地後停 2 秒。",
+  "慢動作分解：每個位置停一下，做 5 到 10 次，檢查腳的落點。",
+  "波比接站姿：3 組，每組 10 下，練爆發力。"
+ ],
+ "mastered": [
+  "白浪裡 10 次能站起 8 次。",
+  "大約 1 秒完成，中間不跪、不停。",
+  "站起後不用再調整腳。",
+  "跌倒時會平平落水，離板子遠一點。"
+ ],
+ "differences": [
+  {
+   "topic": "手放哪裡",
+   "text": "Rapture Surfcamps 主張手掌平放板面、不抓板緣；SurferToday 的說明則是把手移到肋骨旁的板緣握住。新手平放板面，較不會把板子拉斜。"
+  },
+  {
+   "topic": "腳怎麼落地",
+   "text": "Rapture 是後腳先、前腳後的分解動作；SurferToday 是兩腳一起落下。先用分解動作學會，再練成一口氣完成。"
+  }
+ ],
+ "sources": [
+  {
+   "title": "How to Pop Up on a Surfboard（Rapture Surfcamps）",
+   "url": "https://www.rapturecamps.com/learn-to-surf/surf-fundamentals/pop-up"
+  },
+  {
+   "title": "Popping up on a surfboard: learn how to do it fast（SurferToday）",
+   "url": "https://www.surfertoday.com/surfing/how-to-pop-up-fast-on-a-surfboard/amp"
+  }
+ ]
+}

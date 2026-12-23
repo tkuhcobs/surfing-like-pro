@@ -1,0 +1,106 @@
+{
+ "summary": "空中旋轉（Air reverse）是在空中讓人和板一起轉半圈以上，常以倒著的方向落下，再轉回前方。",
+ "prerequisites": [
+  "空中動作（Air）",
+  "Snap（Snap）"
+ ],
+ "waveConditions": "及腰到胸口、乾淨有力、帶有小斜坡的浪。整排蓋下來的浪段不要跳。水要夠深，前方不能有人。",
+ "steps": [
+  {
+   "title": "全速衝刺",
+   "text": "浪底轉向後加速一兩下，保持低而居中。"
+  },
+  {
+   "title": "離開浪唇",
+   "text": "朝斜坡最高點斜斜上去，從彎曲的膝蓋彈起，後腳壓一下讓板頭抬起。"
+  },
+  {
+   "title": "頭和肩先轉",
+   "text": "朝岸邊的方向打開肩膀，頭帶著轉過 180 度。"
+  },
+  {
+   "title": "帶著板轉",
+   "text": "臀和腿跟上，膝蓋收緊，不要僵住。"
+  },
+  {
+   "title": "倒著或轉正落地",
+   "text": "身體低、在板子中央上方，前腳踝往上勾，準備好吸收晃動。"
+  },
+  {
+   "title": "轉回前方",
+   "text": "站穩後順著力量把板頭轉回，繼續滑。"
+  }
+ ],
+ "videos": [
+  {
+   "youtubeId": "JtHq7Zx9R9I",
+   "title": "How To Frontside Air Reverse | The ULTIMATE Tutorial (POV Footage + Skate Simulation)",
+   "author": "Surfing With Noz",
+   "note": "Noz 的正面空中旋轉完整教學。英文，約 10 分鐘。"
+  },
+  {
+   "youtubeId": "WAGKfjWtw3E",
+   "title": "How to do a Frontside Air-Reverse with Taj Burrow",
+   "author": "Surfline",
+   "note": "Taj Burrow 示範並講解。英文，約 3 分鐘。"
+  },
+  {
+   "youtubeId": "DyInQut2wOs",
+   "title": "HURLEY SURF CLUB | HOW TO FS AIR REVERSE LIKE ELI HANNEMAN",
+   "author": "Hurley",
+   "note": "Eli Hanneman 示範快速旋轉。英文，約 2 分鐘。"
+  }
+ ],
+ "mistakes": [
+  {
+   "problem": "太早低頭看",
+   "fix": "先把旋轉做完，再看落點。"
+  },
+  {
+   "problem": "轉到一半身體僵住",
+   "fix": "頭和肩膀持續帶。"
+  },
+  {
+   "problem": "加速時亂揮身體",
+   "fix": "保持低而安靜。"
+  },
+  {
+   "problem": "速度不夠",
+   "fix": "先衝到最快再跳。"
+  },
+  {
+   "problem": "落地偏離板子中央",
+   "fix": "身體收緊，對準板子中間。"
+  }
+ ],
+ "landDrills": [
+  "陸上轉身：原地小跳轉 90 度，再到 180 度，膝蓋彎曲落地。用軟墊。",
+  "頭肩帶動：站姿不動，頭和肩先轉，臀再跟上。",
+  "拍影片：在小浪練習，看頭有沒有先轉。"
+ ],
+ "mastered": [
+  "已能穩定完成直線的 Air。",
+  "轉完落在板子中央。",
+  "能滑離落點，不是只碰到就倒。"
+ ],
+ "differences": [
+  {
+   "topic": "落在板子哪裡",
+   "text": "Pacific Surf 的教學寫落在板尾、重心居中；職業比賽落地的研究則發現，成功的落地多半是身體在板子中央上方，而且前腳踝往上勾。本頁採用研究的結論。"
+  }
+ ],
+ "sources": [
+  {
+   "title": "How to Land Your First Air Reverse（Pacific Surf）",
+   "url": "https://www.pacificsurf.com/how-to-land-your-first-air-reverse-a-play-by-play-for-progressing-surfers/"
+  },
+  {
+   "title": "Understanding successful and unsuccessful landings of aerial maneuver variations in professional surfing（University of Wollongong）",
+   "url": "https://ro.uow.edu.au/smhpapers/5270"
+  },
+  {
+   "title": "A Guide to Surfing Airs（Ombe）",
+   "url": "https://ombe.co/guides/a-guide-to-surfing-airs"
+  }
+ ]
+}

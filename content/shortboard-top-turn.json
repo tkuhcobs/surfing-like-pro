@@ -1,0 +1,98 @@
+{
+ "summary": "浪頂轉向（Top turn）是在浪壁上段把板頭帶回下方，接續下一個浪底轉向。它是 Cutback、Snap 的基礎。",
+ "prerequisites": [
+  "浪底轉向（Bottom turn）",
+  "加速（Pumping）"
+ ],
+ "waveConditions": "選浪面夠陡、浪唇成形但還沒猛烈甩下的浪段。先在小而慢的浪練，再到胸口高度。",
+ "steps": [
+  {
+   "title": "帶速度上來",
+   "text": "先做好浪底轉向，選定浪唇下方的目標。"
+  },
+  {
+   "title": "先看下面",
+   "text": "大約爬到浪高四分之三時，頭先轉向要回去的地方，肩膀和手跟著轉。"
+  },
+  {
+   "title": "換邊壓",
+   "text": "從靠浪側的板緣，換到另一側的板緣。"
+  },
+  {
+   "title": "後腳推",
+   "text": "重心多放在後腳，推板尾畫出弧線，前腳引導板頭。"
+  },
+  {
+   "title": "蹲低回來",
+   "text": "板子往下時彎膝、胸口往前，準備下一個浪底轉向。"
+  }
+ ],
+ "videos": [
+  {
+   "youtubeId": "tXpNJK5abK4",
+   "title": "The MOST important intermediate surfing manoeuvre | detailed surf lesson",
+   "author": "Kale Brock (Kale Brock)",
+   "note": "Kale Brock 詳細拆解中階的關鍵轉向。英文，約 10 分鐘。"
+  },
+  {
+   "youtubeId": "6dZINZzYjus",
+   "title": "Ep 6: How to do Top Turns (Free High Performance Surf Course)",
+   "author": "Matt Bromley",
+   "note": "Matt Bromley 說明浪頂轉向的重點。英文，約 2 分鐘。"
+  },
+  {
+   "youtubeId": "l61K_-eVoyE",
+   "title": "WHY YOUR TOP TURNS SUCK - It Starts Here",
+   "author": "Renegade Surf Travel",
+   "note": "為什麼轉不好，問題常在浪底轉向。英文，約 7 分鐘。"
+  }
+ ],
+ "mistakes": [
+  {
+   "problem": "在浪壁中間就轉",
+   "fix": "到上三分之一、浪唇下方再轉。"
+  },
+  {
+   "problem": "太晚看下面",
+   "fix": "爬到四分之三高就先轉頭，否則容易從浪背出去。"
+  },
+  {
+   "problem": "只轉腳，身體沒轉",
+   "fix": "頭和前肩先帶。"
+  },
+  {
+   "problem": "重心留在前腳",
+   "fix": "轉的瞬間把重量移到後腳。"
+  },
+  {
+   "problem": "轉完站太高",
+   "fix": "彎膝，胸口往前，帶著速度回去。"
+  }
+ ],
+ "landDrills": [
+  "頭肩帶動：陸上站姿，頭、肩、臀依序轉回下方，左右各 10 次。",
+  "衝浪滑板（Surfskate）：在平整、沒有車的地面，戴安全帽和護具，先用走路的速度練。把浪底轉向和浪頂轉向連起來做。",
+  "一道浪連三組：每道浪試著連續做三次「浪底、浪頂」。"
+ ],
+ "mastered": [
+  "轉完還有速度。",
+  "能直接接下一個浪底轉向。",
+  "板尾不亂滑。"
+ ],
+ "differences": [
+  {
+   "topic": "前後腳的重量",
+   "text": "Rapture Surfcamps 建議轉的瞬間後腳約 70%、前腳約 30%；Barefoot Surf Travel 只說以後腳為主，下來時重心往前。重點是轉的時候在後，回來時要移到前面。"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Top Turn: Redirecting at the Lip（Rapture Surfcamps）",
+   "url": "https://www.rapturecamps.com/learn-to-surf/surf-maneuvers/top-turn"
+  },
+  {
+   "title": "How To Do Top Turns（Barefoot Surf Travel）",
+   "url": "https://barefootsurftravel.com/?p=9706"
+  }
+ ]
+}

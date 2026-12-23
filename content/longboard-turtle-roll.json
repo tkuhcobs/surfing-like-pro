@@ -1,0 +1,105 @@
+{
+ "summary": "烏龜翻（Turtle roll）是連人帶板翻過來，讓白浪從板底通過。長板浮力大、壓不下去，這是主要的越浪方式。",
+ "prerequisites": [
+  "越浪（共通基礎）"
+ ],
+ "waveConditions": "先在平靜水面練，再到膝蓋、腰部高的白浪。水要夠深，頭不會碰到底。浪太大時，等空檔或走水道。",
+ "steps": [
+  {
+   "title": "正對浪划",
+   "text": "保持速度，板子和浪垂直。先看後面有沒有人。"
+  },
+  {
+   "title": "抓緊板緣",
+   "text": "雙手抓在胸口兩側，深吸一口氣。"
+  },
+  {
+   "title": "翻過去",
+   "text": "浪到前約 2 到 3 秒，一次翻過去，身體在水下、板子在上面。"
+  },
+  {
+   "title": "拉住板",
+   "text": "手肘彎曲，把板拉近胸口，板頭保持正對浪。"
+  },
+  {
+   "title": "翻回來",
+   "text": "拉力一變小就翻正、爬上板，馬上繼續划。"
+  }
+ ],
+ "videos": [
+  {
+   "youtubeId": "Mscidy9HG7Q",
+   "title": "How To Turtle Roll A Longboard & Get Through Waves.",
+   "author": "Surf With Ruby",
+   "note": "Ruby 示範長板過浪的幾種方法。英文，約 6 分鐘。"
+  },
+  {
+   "youtubeId": "AO1UHFrj5TQ",
+   "title": "How to Turtle Roll: Surf Tutorial",
+   "author": "Holly Beck",
+   "note": "Holly Beck 分解烏龜翻。英文，約 5 分鐘。"
+  },
+  {
+   "youtubeId": "Ez9TbXFS2yk",
+   "title": "How to Turtle Roll on a Longboard — Get Through Any Wave (ISA Coach Guide)",
+   "author": "Rapturecamps",
+   "note": "Rapture 教練示範。英文，約 3 分鐘。"
+  }
+ ],
+ "mistakes": [
+  {
+   "problem": "浪到了才翻",
+   "fix": "提早 2 到 3 秒。"
+  },
+  {
+   "problem": "板子歪掉",
+   "fix": "翻之前先讓板頭正對浪。"
+  },
+  {
+   "problem": "手臂伸直，板離太遠",
+   "fix": "手肘彎曲，拉近胸口。"
+  },
+  {
+   "problem": "翻得猶豫",
+   "fix": "一次翻到底。"
+  },
+  {
+   "problem": "鬆手",
+   "fix": "抓緊，不要靠腳繩，它可能會斷。"
+  }
+ ],
+ "landDrills": [
+  "平靜水面：翻過去停 3 秒、翻回來划 5 下，做 10 次。旁邊要有同伴。",
+  "逐步加深：從淺的小白浪開始，數每次要划幾下才補回距離。",
+  "放鬆呼吸：翻之前正常吸一口氣就好，不要連續急促換氣，也不要獨自練憋氣。"
+ ],
+ "mastered": [
+  "浪過後板子還在手上。",
+  "幾乎沒有被往後推。",
+  "翻回來就能立刻划。"
+ ],
+ "differences": [
+  {
+   "topic": "腳要不要夾住板子",
+   "text": "Rapture Surfcamps 說強浪時可以用腿夾住或勾住板；SurferToday 說不要用腿夾。先練好手的力量和拉近板子。"
+  },
+  {
+   "topic": "翻之前要不要一直划",
+   "text": "Rapture 著重保持速度、晚一點翻；SurferToday 建議看到大浪就停划，提早就位。沒把握時，寧可稍早。"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Turtle Roll: Getting Through Waves on a Longboard（Rapture Surfcamps）",
+   "url": "https://www.rapturecamps.com/learn-to-surf/paddling/turtle-roll"
+  },
+  {
+   "title": "How to turtle roll a surfboard（SurferToday）",
+   "url": "https://www.surfertoday.com/surfing/how-to-turtle-roll-a-surfboard/amp"
+  },
+  {
+   "title": "How to get past waves（Aotearoa Surf）",
+   "url": "https://aotearoasurf.co.nz/how-to-get-past-waves/"
+  }
+ ]
+}

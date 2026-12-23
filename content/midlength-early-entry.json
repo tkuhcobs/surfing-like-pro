@@ -1,0 +1,97 @@
+{
+ "summary": "中尺寸板划得快，浪還沒變很陡就能滑進去。早一點進浪，就有更多時間站好、選方向。",
+ "prerequisites": [
+  "越浪方式（Getting out）",
+  "白浪起乘（共通基礎）"
+ ],
+ "waveConditions": "浪面緩、慢慢隆起的浪最適合。很陡、很快的浪，板頭容易插水。",
+ "steps": [
+  {
+   "title": "坐外面一點",
+   "text": "坐在多數人起乘點稍外側，看得到浪開始隆起。但別因此把每道浪都拿走。"
+  },
+  {
+   "title": "早點划",
+   "text": "浪到之前就開始，划得長而有力。"
+  },
+  {
+   "title": "胸口往前壓",
+   "text": "板尾被抬起時頭壓低、重心往前，再多划 2 到 3 下。"
+  },
+  {
+   "title": "從容站起",
+   "text": "板子自己往前滑時，一次站起。"
+  },
+  {
+   "title": "直接斜走",
+   "text": "看著浪肩，讓板頭往浪肩走，避免直衝到底。"
+  }
+ ],
+ "videos": [
+  {
+   "youtubeId": "5evSFVqzLTQ",
+   "title": "Surfing 101: HOW TO Paddle In Like a Pro and Catch Waves with Ease",
+   "author": "SURFER",
+   "note": "划水進浪的共通步驟（短板示範）。英文，約 4 分鐘。"
+  },
+  {
+   "youtubeId": "bwQAltuj6Bk",
+   "title": "Take Off Problem: Getting Dragged Up The Wave On A Mid Length",
+   "author": "HODI .tv",
+   "note": "解決被浪往上拖的起乘問題。英文，約 1 分鐘。"
+  },
+  {
+   "youtubeId": "OAy2LQ2Ii34",
+   "title": "How to surf mid-lengths (and longer surfboards) | SURF LESSON",
+   "author": "Kale Brock (Kale Brock)",
+   "note": "Kale Brock 的中尺寸完整課程。英文，約 24 分鐘。"
+  }
+ ],
+ "mistakes": [
+  {
+   "problem": "趴太後面，抓不到浪",
+   "fix": "往前挪，板頭離水面幾公分。"
+  },
+  {
+   "problem": "浪已經很陡才開始划",
+   "fix": "提早轉身划。"
+  },
+  {
+   "problem": "板尾一抬就停划",
+   "fix": "再划 2 到 3 下。"
+  },
+  {
+   "problem": "直直下浪",
+   "fix": "起乘時就看浪肩，板頭帶斜。"
+  },
+  {
+   "problem": "坐外面就每道都抓",
+   "fix": "輪流，讓別人也有浪。"
+  }
+ ],
+ "landDrills": [
+  "長划水：每一下都推到臀部，10 下為一組，數划幾下能到同一個點。",
+  "起乘接轉頭：陸上起乘後馬上看向左或右。",
+  "看隆起：在岸上指出哪道浪開始隆起，猜它何時會崩。"
+ ],
+ "mastered": [
+  "浪還平緩時就滑進去。",
+  "站起來之前已經選好方向。",
+  "不需要猛划。"
+ ],
+ "differences": [],
+ "sources": [
+  {
+   "title": "How to Catch Unbroken (Green) Waves（Rapture Surfcamps）",
+   "url": "https://www.rapturecamps.com/learn-to-surf/wave-knowledge/catching-unbroken-waves"
+  },
+  {
+   "title": "How to Find & Catch Unbroken Waves（Barefoot Surf Travel）",
+   "url": "https://barefootsurftravel.com/?p=6712"
+  },
+  {
+   "title": "How to angle the take-off and common mistakes（Ombe）",
+   "url": "https://www.ombe.co/guides/how-to-angle-the-take-off-and-common-mistakes"
+  }
+ ]
+}

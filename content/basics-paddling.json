@@ -1,0 +1,98 @@
+{
+ "summary": "衝浪大部分時間都在划水。趴的位置決定阻力，划手的方式決定推力。兩件事都對了，才有體力和速度去抓浪。",
+ "prerequisites": [
+  "選板與裝備（Gear）"
+ ],
+ "waveConditions": "先在平靜的水面或白浪區內側練習，等能划直線、不左右晃，再划去浪區。",
+ "steps": [
+  {
+   "title": "趴在中線",
+   "text": "胸骨對準板子中線。板頭離水面約 2 到 5 公分，太前面會插水，太後面會翹高。"
+  },
+  {
+   "title": "抬起胸口",
+   "text": "下背微微拱起，雙腳併攏，頭保持穩定、看前方。"
+  },
+  {
+   "title": "手伸到前方入水",
+   "text": "指尖先入水，手肘彎曲、保持比手高，靠近板邊。"
+  },
+  {
+   "title": "往後推過臀部",
+   "text": "用手掌和前臂把水往後推，不是往下壓。手肘先出水，再換另一隻手。"
+  }
+ ],
+ "videos": [
+  {
+   "youtubeId": "JbSVDTpFscU",
+   "title": "How to Paddle on a Surfboard - Top 2 concepts to optimize your paddling technique | How to surf",
+   "author": "Barefoot Surf",
+   "note": "Barefoot Surf 用兩個觀念改善划水。英文，約 8 分鐘。"
+  },
+  {
+   "youtubeId": "itMMOcorlrU",
+   "title": "Paddling Technique Ultimate Guide: Power, Longevity & Efficiency",
+   "author": "Surf Simply",
+   "note": "Surf Simply 講解減少阻力和有效推水。英文，約 6 分鐘。"
+  },
+  {
+   "youtubeId": "GfDNTfk09ao",
+   "title": "Paddling Technique for Beginner Surfers",
+   "author": "Mission Bay Aquatic Center",
+   "note": "划水教練 Rob Case 給新手的建議。英文，約 5 分鐘。"
+  }
+ ],
+ "mistakes": [
+  {
+   "problem": "趴太後面，板頭翹高",
+   "fix": "往前移，直到板頭離水面約 2 到 5 公分。"
+  },
+  {
+   "problem": "趴太前面，板頭插水",
+   "fix": "往後退一點。"
+  },
+  {
+   "problem": "划得又短又急",
+   "fix": "每一下都推到臀部旁。"
+  },
+  {
+   "problem": "兩腳張開亂踢",
+   "fix": "雙腳併攏，放在板上。"
+  },
+  {
+   "problem": "手臂伸直硬划",
+   "fix": "入水後彎手肘，用前臂推水。"
+  },
+  {
+   "problem": "頭一直晃",
+   "fix": "視線固定在前方，下巴離開板面。"
+  }
+ ],
+ "landDrills": [
+  "趴姿停留：趴在地上抬胸，雙腳併攏，停 20 秒，休息後重複。",
+  "握拳划水：下水握拳划 30 下，再張開手划 30 下，感覺前臂推水。",
+  "單手划水：每邊 20 下，再換成交替划，注意是否推到臀部。"
+ ],
+ "mastered": [
+  "划直線時板子不左右晃。",
+  "同一段距離需要的划手次數變少。",
+  "累的時候動作仍然完整。",
+  "加速時只變快，不變短。"
+ ],
+ "differences": [
+  {
+   "topic": "手掌要不要彎成杯狀",
+   "text": "Rapture Surfcamps 建議手指併攏、微微彎；Barefoot Surf Travel 把彎成杯狀列為錯誤，主張手放鬆伸直。共同點是手指不要張開、靠前臂一起推水。"
+  }
+ ],
+ "sources": [
+  {
+   "title": "How To Perfect Your Paddle Technique（Barefoot Surf Travel）",
+   "url": "https://barefootsurftravel.com/?p=6155"
+  },
+  {
+   "title": "Paddle Technique: How to Paddle a Surfboard Efficiently（Rapture Surfcamps）",
+   "url": "https://www.rapturecamps.com/learn-to-surf/paddling/paddle-technique"
+  }
+ ]
+}

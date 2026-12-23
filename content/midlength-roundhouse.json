@@ -1,0 +1,98 @@
+{
+ "summary": "Roundhouse cutback（大弧線切回）是從浪肩一路轉回白浪，碰到白浪後再轉回前方，路線像一個橫躺的 8。",
+ "prerequisites": [
+  "Carving（Carving）",
+  "弧線浪底轉向（Bottom turn）"
+ ],
+ "waveConditions": "最適合浪壁長、浪肩開闊的浪，例如岬角浪。你跑到浪的前面、浪肩變平時使用。",
+ "steps": [
+  {
+   "title": "全速到浪肩",
+   "text": "留在浪壁高處，帶著速度。"
+  },
+  {
+   "title": "畫第一個彎",
+   "text": "換到外側板緣，長而穩地壓。前肩朝岸邊打開。"
+  },
+  {
+   "title": "一路看白浪",
+   "text": "不要中途放掉，把弧線走完。"
+  },
+  {
+   "title": "碰到白浪",
+   "text": "板頭碰到已經開始變軟的白浪，膝蓋彎曲吸收。"
+  },
+  {
+   "title": "借力轉回",
+   "text": "重心往前、換板緣，轉回前進方向。"
+  }
+ ],
+ "videos": [
+  {
+   "youtubeId": "kVHhU5uYJSM",
+   "title": "Devon Howard: How to do a Cutback on a Midlength, A Step-by-Step Guide",
+   "author": "Basis Surf",
+   "note": "Devon Howard 用中尺寸分步驟教 Cutback。英文，約 7 分鐘。"
+  },
+  {
+   "youtubeId": "JOhGY4AWKSM",
+   "title": "How To Do A ROUNDHOUSE CUTBACK | Surfing 101",
+   "author": "How to Rip",
+   "note": "How to Rip 講解 Roundhouse。英文，約 3 分鐘。"
+  },
+  {
+   "youtubeId": "p_NeKeW6tZI",
+   "title": "How to (ROUNDHOUSE) CUTBACK - Surfskate Tutorial",
+   "author": "Shane Lai",
+   "note": "用衝浪滑板練 Cutback 和 Roundhouse。英文，約 5 分鐘。"
+  }
+ ],
+ "mistakes": [
+  {
+   "problem": "速度不夠",
+   "fix": "轉之前先走高線加速。"
+  },
+  {
+   "problem": "轉到一半就停",
+   "fix": "眼睛繼續看白浪。"
+  },
+  {
+   "problem": "板子放平地滑",
+   "fix": "壓住板緣。"
+  },
+  {
+   "problem": "太早撞上白浪",
+   "fix": "等白浪稍微變軟再碰。"
+  },
+  {
+   "problem": "碰到白浪時站直",
+   "fix": "蹲低吸收。"
+  }
+ ],
+ "landDrills": [
+  "衝浪滑板（Surfskate）：在平整、沒有車的地面，戴安全帽和護具，先用走路的速度練。畫完整的 8 字。",
+  "頭肩帶動：轉頭看身後的目標，停 2 秒，再轉回前方。",
+  "先練半個：只做第一個彎到面對白浪，穩了再加上轉回。"
+ ],
+ "mastered": [
+  "能完成完整的 8 字。",
+  "碰到白浪後能轉回前方。",
+  "轉完還有速度。"
+ ],
+ "differences": [
+  {
+   "topic": "重心放哪隻腳",
+   "text": "Rapture Surfcamps 建議弧線中後腳約 65% 到 70%；SurferToday 說讓前腳承受大部分重量。板型和浪不同，感覺會不同，先求板緣穩定吃水。"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Cutback: Returning to the Power Source（Rapture Surfcamps）",
+   "url": "https://www.rapturecamps.com/learn-to-surf/surf-maneuvers/cutback"
+  },
+  {
+   "title": "How to do a full roundhouse cutback（SurferToday）",
+   "url": "https://www.surfertoday.com/surfing/how-to-do-a-full-roundhouse-cutback/amp"
+  }
+ ]
+}

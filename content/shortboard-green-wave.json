@@ -1,0 +1,98 @@
+{
+ "summary": "綠浪（Green wave）是還沒崩的浪。它比白浪快，時機也更短，要先用划水追上浪的速度，再起乘往浪肩滑。",
+ "prerequisites": [
+  "白浪起乘（共通基礎）",
+  "看浪（共通基礎）"
+ ],
+ "waveConditions": "選有明顯浪峰、浪肩慢慢斜下去的小浪。先能在白浪裡 10 次站起約 8 次，再來練綠浪。",
+ "steps": [
+  {
+   "title": "先划起來",
+   "text": "在浪到之前就轉身、趴好、開始划，累積速度。邊划邊回頭看浪變陡了沒。"
+  },
+  {
+   "title": "多划幾下",
+   "text": "感覺板尾被抬起時不要停，再用力划 2 到 3 下。"
+  },
+  {
+   "title": "推起上身",
+   "text": "板子自己加速時，手推板面、抬胸，眼睛看浪肩。"
+  },
+  {
+   "title": "一次站起",
+   "text": "腳直接到位，膝蓋彎曲。"
+  },
+  {
+   "title": "順著浪面走",
+   "text": "頭和肩膀轉向浪肩，沿著浪面滑，不要直衝到底。"
+  }
+ ],
+ "videos": [
+  {
+   "youtubeId": "k_Vd9SYg4wI",
+   "title": "How to Catch an Unbroken Wave | How to Surf - Paddling into Green Waves",
+   "author": "Barefoot Surf",
+   "note": "Barefoot Surf 講解怎麼抓未崩的浪。英文，約 8 分鐘。"
+  },
+  {
+   "youtubeId": "-FSbxbGbGMs",
+   "title": "How To Read & Catch Unbroken Waves / Green Waves",
+   "author": "Meta Surf",
+   "note": "讀浪、位置和時機。英文，約 11 分鐘。"
+  },
+  {
+   "youtubeId": "Iuu_dzLADJg",
+   "title": "How To Progress From White Water Waves To Unbroken Waves",
+   "author": "The Surfers Journey",
+   "note": "從白浪進步到綠浪的方法。英文，約 8 分鐘。"
+  }
+ ],
+ "mistakes": [
+  {
+   "problem": "板尾一抬起就停划",
+   "fix": "那正是要再划 2 到 3 下的訊號。"
+  },
+  {
+   "problem": "趴太後面，浪跑掉",
+   "fix": "往前挪，板頭離水面幾公分，胸口壓低。"
+  },
+  {
+   "problem": "往下看，板頭插水",
+   "fix": "看浪肩。浪很陡時抬胸，並提早起乘。"
+  },
+  {
+   "problem": "坐在太遠的浪肩",
+   "fix": "移近浪峰，那裡的浪面才夠陡。"
+  },
+  {
+   "problem": "太晚站起",
+   "fix": "板子一自己加速就起身。"
+  }
+ ],
+ "landDrills": [
+  "沙灘模擬：在沙上畫板子，划 6 下再起乘，左右兩個方向都練，約 10 分鐘。",
+  "短衝刺划水：全力划 10 秒、休息 20 秒，做 10 組。",
+  "回頭看浪：每次划水都練習回頭看一眼浪的狀態。"
+ ],
+ "mastered": [
+  "10 道浪能抓到 5 到 7 道。",
+  "浪崩之前已經站好。",
+  "左右兩邊都抓得到。"
+ ],
+ "differences": [
+  {
+   "topic": "起划時板子要直還是斜",
+   "text": "Rapture Surfcamps 建議往浪肩偏 10 到 20 度；Barefoot Surf Travel 建議新手先與岸邊垂直，熟練後再斜。先直後斜比較容易。"
+  }
+ ],
+ "sources": [
+  {
+   "title": "How to Catch Unbroken (Green) Waves（Rapture Surfcamps）",
+   "url": "https://www.rapturecamps.com/learn-to-surf/wave-knowledge/catching-unbroken-waves"
+  },
+  {
+   "title": "How to Find & Catch Unbroken Waves（Barefoot Surf Travel）",
+   "url": "https://barefootsurftravel.com/?p=6712"
+  }
+ ]
+}

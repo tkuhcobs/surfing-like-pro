@@ -1,0 +1,92 @@
+{
+ "summary": "沿浪壁滑行（Trimming）是讓板子橫著走在浪壁上，靠浪本身的力量前進。站位太低會掉進平水區，太高會卡在浪唇，上三分之一附近通常最快。",
+ "prerequisites": [
+  "綠浪起乘（Green wave）"
+ ],
+ "waveConditions": "選浪壁長、崩得不快的浪。浪很緩時走中段，浪陡而有力時走高一點。",
+ "steps": [
+  {
+   "title": "斜著下浪",
+   "text": "起乘後讓板頭朝浪肩，不要直衝岸邊。"
+  },
+  {
+   "title": "靠浪側微壓",
+   "text": "輕輕壓住靠浪那側的板緣。正面用腳趾，背面用腳跟，壓力小而穩定。"
+  },
+  {
+   "title": "看前方浪壁",
+   "text": "看你接下來要經過的地方，不看腳下。"
+  },
+  {
+   "title": "守在中上段",
+   "text": "用很小的重心移動微調高低。覺得變慢，多半是位置太低或跑到浪的前面。"
+  }
+ ],
+ "videos": [
+  {
+   "youtubeId": "vKbm8GX2Rzs",
+   "title": "How to Surf Down the Line",
+   "author": "Barefoot Surf",
+   "note": "Barefoot Surf 教你沿著浪滑。英文，約 6 分鐘。"
+  },
+  {
+   "youtubeId": "GEWpMgZHS9k",
+   "title": "How to Trim on a Surfboard — Ride Down the Line With Speed & Flow (ISA Coach Guide)",
+   "author": "Rapturecamps",
+   "note": "Rapture 教練示範 Trim。英文，約 3 分鐘。"
+  },
+  {
+   "youtubeId": "QA4RxVxLlw4",
+   "title": "Surf Simply's Quick Tips: Trimming vs Carving a Surfboard",
+   "author": "Surf Simply",
+   "note": "Surf Simply 比較 Trim 和 Carving 的差別。英文，約 4 分鐘。"
+  }
+ ],
+ "mistakes": [
+  {
+   "problem": "膝蓋鎖死",
+   "fix": "膝蓋微彎、身體放鬆。"
+  },
+  {
+   "problem": "壓太多板緣",
+   "fix": "減輕壓力，只要能維持方向就好。"
+  },
+  {
+   "problem": "一直待在浪底",
+   "fix": "往上回到浪壁的上三分之一。"
+  },
+  {
+   "problem": "衝太前面",
+   "fix": "稍微往下再回來，或用 Cutback 回到有力的位置。"
+  },
+  {
+   "problem": "看著腳下",
+   "fix": "看前方浪壁。"
+  }
+ ],
+ "landDrills": [
+  "不轉彎練習：一整段時間只抓浪、橫著滑，不做動作，看每道浪能滑多遠。",
+  "視線練習：陸上擺好站姿，頭先轉向側前方，肩膀再跟上。",
+  "衝浪滑板（Surfskate）：在平整、沒有車的地面，戴安全帽和護具，先用走路的速度練。"
+ ],
+ "mastered": [
+  "跟得上浪崩的速度。",
+  "能停在同一個高度。",
+  "不用一直扭動也不會變慢。"
+ ],
+ "differences": [],
+ "sources": [
+  {
+   "title": "Trim and Down the Line Surfing（Rapture Surfcamps）",
+   "url": "https://www.rapturecamps.com/learn-to-surf/surf-maneuvers/trim-and-down-the-line"
+  },
+  {
+   "title": "Speed Generation on a Surfboard（Rapture Surfcamps）",
+   "url": "https://www.rapturecamps.com/learn-to-surf/surf-maneuvers/speed-generation"
+  },
+  {
+   "title": "The art of drawing a line on a wave（SurferToday）",
+   "url": "https://www.surfertoday.com/surfing/the-art-of-drawing-a-line-on-a-wave/amp"
+  }
+ ]
+}

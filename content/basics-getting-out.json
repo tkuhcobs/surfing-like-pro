@@ -1,0 +1,93 @@
+{
+ "summary": "越浪是從岸邊穿過碎浪，到達外側等浪區的過程。先選對路線和空檔，再用推板通過小白浪，就能省下大半體力。",
+ "prerequisites": [
+  "看浪（Reading waves）",
+  "趴板划水（Paddling）"
+ ],
+ "waveConditions": "新手從及腰以下的小白浪練習。浪大到需要鴨潛或烏龜翻時，先把那些動作學會再出去。",
+ "steps": [
+  {
+   "title": "先看路線，等空檔",
+   "text": "下水前看 5 到 10 分鐘，找浪最少碎的水道，並趁一組浪過後出發。走淺水時板子放身側，不要放在你和浪之間。"
+  },
+  {
+   "title": "板頭正對浪",
+   "text": "穩穩划水、保持速度，讓板子和浪垂直。"
+  },
+  {
+   "title": "撐起身體",
+   "text": "白浪到前方約 1 到 2 公尺時，抓住板緣撐起胸口，讓水從你和板子中間流過。"
+  },
+  {
+   "title": "馬上再划",
+   "text": "浪一過就趴下繼續划，不要停在浪區。"
+  }
+ ],
+ "videos": [
+  {
+   "youtubeId": "stEUi9bDTbs",
+   "title": "How to Paddle Out Past the Breakers | Learn How to Surf Series",
+   "author": "Bodhi Surf + Yoga",
+   "note": "Bodhi Surf 完整示範新手怎麼划出去。英文，約 12 分鐘。"
+  },
+  {
+   "youtubeId": "YkXbGTP6eUk",
+   "title": "10 TIPS FOR PADDLING OUT SURFING!",
+   "author": "Casey Willax",
+   "note": "10 個划出去的技巧。英文，約 18 分鐘。"
+  }
+ ],
+ "mistakes": [
+  {
+   "problem": "沒看就衝下去",
+   "fix": "先找水道和空檔。"
+  },
+  {
+   "problem": "板子橫在身前",
+   "fix": "板子放身側，板頭永遠朝向浪。"
+  },
+  {
+   "problem": "浪來前停下來",
+   "fix": "保持速度，撞上白浪前才撐起身體。"
+  },
+  {
+   "problem": "整路用全力",
+   "fix": "平時穩穩划，只在浪來時衝刺。"
+  },
+  {
+   "problem": "丟板潛水",
+   "fix": "除非別無選擇而且後面沒有人，否則抓牢板子。"
+  },
+  {
+   "problem": "一組大浪就放棄",
+   "fix": "坐起來喘口氣，等下一個空檔。"
+  }
+ ],
+ "landDrills": [
+  "趴地推起：趴姿用雙手撐起胸口和身體，停 1 秒再趴下，做 10 下。",
+  "找路線：在岸上指出你的出發點、水道和目的地。",
+  "數空檔：計時兩組浪之間有幾秒。"
+ ],
+ "mastered": [
+  "下水前就選好路線。",
+  "能連續通過幾道小白浪而不被推回岸邊。",
+  "到外側時還有力氣抓浪。",
+  "全程沒有放開板子。"
+ ],
+ "differences": [
+  {
+   "topic": "推板時的細節",
+   "text": "Aotearoa Surf 建議抓板緣撐起，並抬起一隻腳讓重量往前，避免板子被往後推。新手先做到「有速度、板子打直、撐起身體」就夠了。"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Getting Out the Back: Reaching the Lineup（Rapture Surfcamps）",
+   "url": "https://www.rapturecamps.com/learn-to-surf/paddling/getting-out-the-back"
+  },
+  {
+   "title": "How to get past waves（Aotearoa Surf）",
+   "url": "https://aotearoasurf.co.nz/how-to-get-past-waves/"
+  }
+ ]
+}

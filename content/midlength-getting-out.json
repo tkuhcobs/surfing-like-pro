@@ -1,0 +1,95 @@
+{
+ "summary": "中尺寸板浮力比短板大，很多時候壓不下去。要依浪的大小和板的浮力，選擇撐過去、翻過去，或從水道繞過去。",
+ "prerequisites": [
+  "越浪（共通基礎）"
+ ],
+ "waveConditions": "先從及腰以下的白浪練習撐過。浪超過胸口、又沒有水道時，等空檔再出去。",
+ "steps": [
+  {
+   "title": "找水道",
+   "text": "先在岸上看 5 到 10 分鐘，從浪最少崩的地方出去，並等一組浪過後出發。"
+  },
+  {
+   "title": "保持速度",
+   "text": "板頭正對浪，穩定划水。"
+  },
+  {
+   "title": "撐起過浪",
+   "text": "小白浪到前方約 1 到 2 公尺時，抓板緣撐起身體，讓水從中間流過。"
+  },
+  {
+   "title": "大浪就翻板",
+   "text": "深吸一口氣，抓緊板緣翻到板子下面，手肘彎曲把板拉近，浪過後翻回來繼續划。"
+  }
+ ],
+ "videos": [
+  {
+   "youtubeId": "IbXk0PFKfpg",
+   "title": "How To Duckdive, Turtle Roll and Negotiate The Waves",
+   "author": "The Surfers Journey",
+   "note": "一次看懂鴨潛、烏龜翻和過浪選擇。英文，約 7 分鐘。"
+  },
+  {
+   "youtubeId": "vtjWNrp_irM",
+   "title": "How to Do A Midlength Duckdive",
+   "author": "Conatus Surf Club",
+   "note": "7 呎 6 吋以下的中尺寸怎麼鴨潛。英文，約 7 分鐘。"
+  }
+ ],
+ "mistakes": [
+  {
+   "problem": "板子斜著過浪",
+   "fix": "板頭正對浪，否則會被捲走。"
+  },
+  {
+   "problem": "看到浪就停下",
+   "fix": "保持速度過去。"
+  },
+  {
+   "problem": "大白浪還想撐過去",
+   "fix": "改成翻板。"
+  },
+  {
+   "problem": "翻板時手臂伸直",
+   "fix": "把板子拉近胸口。"
+  },
+  {
+   "problem": "硬衝浪區中央",
+   "fix": "繞到水道。"
+  }
+ ],
+ "landDrills": [
+  "趴地撐起：撐 1 秒再趴下，10 下。",
+  "平靜水面翻板：翻過去停 3 秒、翻回來划 5 下，做 10 次。旁邊要有同伴。",
+  "岸上選路線：指出水道，並說出每道浪要撐過還是翻板。"
+ ],
+ "mastered": [
+  "下水前就選好路線。",
+  "能立刻判斷要撐過、翻板還是等一下。",
+  "過浪後不會被推回很遠。"
+ ],
+ "differences": [
+  {
+   "topic": "中尺寸能不能鴨潛",
+   "text": "Rapture Surfcamps 認為約 7 呎、45 公升以下才適合，50 公升以上改用翻板；也有教學示範用 7 呎 6 吋鴨潛。取決於板的浮力和你的體重。"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Getting Out the Back: Reaching the Lineup（Rapture Surfcamps）",
+   "url": "https://www.rapturecamps.com/learn-to-surf/paddling/getting-out-the-back"
+  },
+  {
+   "title": "How to get past waves（Aotearoa Surf）",
+   "url": "https://aotearoasurf.co.nz/how-to-get-past-waves/"
+  },
+  {
+   "title": "Turtle Roll: Getting Through Waves on a Longboard（Rapture Surfcamps）",
+   "url": "https://www.rapturecamps.com/learn-to-surf/paddling/turtle-roll"
+  },
+  {
+   "title": "How to Duck Dive a Surfboard（Rapture Surfcamps）",
+   "url": "https://www.rapturecamps.com/learn-to-surf/paddling/duck-dive/"
+  }
+ ]
+}

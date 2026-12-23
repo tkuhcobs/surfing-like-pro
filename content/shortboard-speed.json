@@ -1,0 +1,93 @@
+{
+ "summary": "加速（Pumping）是在浪壁上反覆上下，用腿的屈伸把高度換成速度。力量來自浪和重力，不是來自手。",
+ "prerequisites": [
+  "沿浪壁滑行（Trimming）"
+ ],
+ "waveConditions": "需要有斜度的浪壁。浪本身就夠快時不用加速，走好高線就行。",
+ "steps": [
+  {
+   "title": "往上走",
+   "text": "從靠近浪峰、有斜度的地方開始。板子上爬時身體放輕，順著往上。"
+  },
+  {
+   "title": "到上半部",
+   "text": "到浪壁的上三分之一，看向下一段浪壁。"
+  },
+  {
+   "title": "往下壓",
+   "text": "板子往下時，用腿把板子往下推，重心略往前腳。"
+  },
+  {
+   "title": "再往上",
+   "text": "在滑到平水區之前就轉上來，保持固定節奏。"
+  }
+ ],
+ "videos": [
+  {
+   "youtubeId": "K85iw0PMg4w",
+   "title": "How to Generate Speed | The Pumping Technique - Learn How Advanced Surfers Accelerate.",
+   "author": "Barefoot Surf",
+   "note": "Barefoot Surf 完整拆解加速。英文，約 12 分鐘。"
+  },
+  {
+   "youtubeId": "PakuHFOStd4",
+   "title": "Boost Your Surf Speed: Pumping vs Tic Tacking Explained",
+   "author": "Shannon Ainslie",
+   "note": "Shannon Ainslie 比較加速和左右扭板。英文，約 4 分鐘。"
+  },
+  {
+   "youtubeId": "FEUM4fCde40",
+   "title": "How to Generate Speed with Mick Fanning",
+   "author": "Surfline",
+   "note": "世界冠軍 Mick Fanning 談加速。英文，約 2 分鐘。"
+  }
+ ],
+ "mistakes": [
+  {
+   "problem": "只有手和上半身在動",
+   "fix": "用腿出力，手只是配合。"
+  },
+  {
+   "problem": "節奏跟浪不合",
+   "fix": "放慢，配合板子的上下，不要硬踩。"
+  },
+  {
+   "problem": "在浪底平水區扭",
+   "fix": "回到浪壁上段再做。"
+  },
+  {
+   "problem": "動作又小又急",
+   "fix": "用更多浪面，做得長而順。"
+  },
+  {
+   "problem": "一直踩後腳",
+   "fix": "往下時重心稍微往前。"
+  }
+ ],
+ "landDrills": [
+  "蹲伸節奏：陸上擺好站姿，慢慢蹲下、伸展，手臂跟著擺，1 分鐘。",
+  "只加速的一節：每道浪做完一次浪底轉向後只練加速，數每道做了幾下。",
+  "衝浪滑板（Surfskate）：在平整、沒有車的地面，戴安全帽和護具，先用走路的速度練。只用身體上下加速，不用腳蹬地。"
+ ],
+ "mastered": [
+  "每做一下都感覺更快。",
+  "能通過崩得快的浪段。",
+  "上下動作連成一條線。"
+ ],
+ "differences": [
+  {
+   "topic": "什麼時候蹲、什麼時候伸",
+   "text": "Rapture Surfcamps 寫往下時伸展、往上時蹲縮；Barefoot Surf Travel 寫往下時蹲低變重、往上時伸展。兩種講法都是要配合浪面轉換身體的輕重，實際上請以「有沒有變快」來判斷，最好請教練看影片。"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Speed Generation on a Surfboard（Rapture Surfcamps）",
+   "url": "https://www.rapturecamps.com/learn-to-surf/surf-maneuvers/speed-generation"
+  },
+  {
+   "title": "How To Generate Speed On A Surfboard（Barefoot Surf Travel）",
+   "url": "https://barefootsurftravel.com/?p=9568"
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "summary": "管浪（Barrel）是浪唇往前甩出、形成中空時，人在裡面滑行。關鍵是把速度調到和浪一樣，並一直看著出口。",
+ "prerequisites": [
+  "沿浪壁滑行（Trimming）",
+  "加速（Pumping）",
+  "浪底轉向（Bottom turn）"
+ ],
+ "waveConditions": "中空的浪常出現在礁岩、陡峭的沙洲，離岸風更有利。先從沙底的小浪開始。先弄清楚水深和底部，礁岩浪建議戴頭盔、穿防撞背心，不要單獨下水。整排一起蓋下來的浪沒有出口，不要進去。",
+ "steps": [
+  {
+   "title": "看浪壁變陡",
+   "text": "帶著速度，提早看出浪唇會在哪裡甩出。"
+  },
+  {
+   "title": "減速",
+   "text": "後腳輕踩、後手拖浪壁，慢慢減速等浪唇過來。不要一下踩太重。"
+  },
+  {
+   "title": "縮小身體",
+   "text": "膝蓋深彎、臀部壓低，靠近浪壁，低頭。"
+  },
+  {
+   "title": "看出口",
+   "text": "眼睛一直看著前方的亮光，身體和板子會跟著走。"
+  },
+  {
+   "title": "加速出去",
+   "text": "放開手、重心往前，保持低姿勢衝出去。"
+  }
+ ],
+ "videos": [
+  {
+   "youtubeId": "wUkmZjfNyV0",
+   "title": "You'll never get barrelled until you understand this | IN-DEPTH SURF LESSON",
+   "author": "Kale Brock (Kale Brock)",
+   "note": "Kale Brock 深入講解管浪的原理。英文，約 20 分鐘。"
+  },
+  {
+   "youtubeId": "L_tLgBaXUOY",
+   "title": "How To Surf Your First Barrel | How To Barrel Ride | Surfing Barrels For Intermediate Surfers | Surf",
+   "author": "Shannon Ainslie",
+   "note": "Shannon Ainslie 給中階者的第一個管浪。英文，約 8 分鐘。"
+  },
+  {
+   "youtubeId": "9T8uVJ1VwHc",
+   "title": "Surf Tips - How to get Barreled",
+   "author": "Ticket to Ride",
+   "note": "管浪入門重點。英文，約 4 分鐘。"
+  }
+ ],
+ "mistakes": [
+  {
+   "problem": "站太高",
+   "fix": "縮低身體，否則會被浪唇打到。"
+  },
+  {
+   "problem": "進去時太快",
+   "fix": "提早減速，不然會跑到管浪前面。"
+  },
+  {
+   "problem": "一直減速",
+   "fix": "進去後放開手、重心往前。"
+  },
+  {
+   "problem": "眼睛看浪唇",
+   "fix": "盯著出口。"
+  },
+  {
+   "problem": "驚慌跳板",
+   "fix": "能衝就衝到底。真的跌倒時護住頭，不要頭朝下跳水。"
+  }
+ ],
+ "landDrills": [
+  "低蹲停留：深蹲、前手指向前方，停 20 到 30 秒。",
+  "減速練習：在安全的小浪上練後腳踩、手拖浪壁，再放開加速。",
+  "岸上看浪：看中空的浪，判斷哪些有出口、哪些會整排蓋下來。"
+ ],
+ "mastered": [
+  "能讓浪唇從頭上過去。",
+  "在裡面能加速和減速。",
+  "能從出口滑出來。"
+ ],
+ "differences": [
+  {
+   "topic": "要不要減速",
+   "text": "Rapture Surfcamps 把減速列為進管浪的重要步驟；SurferToday 則強調保持速度。取決於你和浪的相對位置：太前面就減速，落在後面就加速。"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Barrel Riding: Inside the Tube（Rapture Surfcamps）",
+   "url": "https://www.rapturecamps.com/learn-to-surf/surf-maneuvers/barrel-riding/"
+  },
+  {
+   "title": "How to get barreled（SurferToday）",
+   "url": "https://www.surfertoday.com/surfing/how-to-get-barreled/amp"
+  },
+  {
+   "title": "How to stall a surfboard（SurferToday）",
+   "url": "https://www.surfertoday.com/surfing/how-to-stall-a-surfboard/amp"
+  }
+ ]
+}

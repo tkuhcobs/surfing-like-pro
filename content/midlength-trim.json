@@ -1,0 +1,92 @@
+{
+ "summary": "Trim（貼浪滑行）是讓板子停在浪壁最有效率的一條線上，不用一直扭動也有速度。中尺寸板兼具滑行和轉向，很適合練這件事。",
+ "prerequisites": [
+  "提早抓浪（Early entry）"
+ ],
+ "waveConditions": "浪壁長、崩得平均的浪最好。浪陡就走高，浪緩就走中段。",
+ "steps": [
+  {
+   "title": "走上半部",
+   "text": "先試浪壁的上三分之一。不用出力也加速，就是找對了。"
+  },
+  {
+   "title": "重心在中間",
+   "text": "膝蓋微彎、身體放鬆，前後腳大約各半。"
+  },
+  {
+   "title": "微調高低",
+   "text": "輕壓靠浪側的板緣。漂太高就稍往前腳，掉太低就稍往後腳，動作都很小。"
+  },
+  {
+   "title": "放鬆",
+   "text": "配合白浪的速度，讓板自己跑。"
+  }
+ ],
+ "videos": [
+  {
+   "youtubeId": "-wyugjxjq6U",
+   "title": "Devon Howard: How to Generate Speed on Midlengths",
+   "author": "Basis Surf",
+   "note": "Devon Howard 談中尺寸怎麼產生速度。英文，約 16 分鐘。"
+  },
+  {
+   "youtubeId": "RhkAx1Iz6_A",
+   "title": "How to Surf a MID-LENGTH Surboard like a PRO",
+   "author": "Adrian Irizarry",
+   "note": "中尺寸的基本騎法。英文，約 4 分鐘。"
+  },
+  {
+   "youtubeId": "HDMxcbf5RfU",
+   "title": "Surf the highline for speed",
+   "author": "Surf Simply",
+   "note": "Surf Simply 說明高線的速度。英文，約 1 分鐘。"
+  }
+ ],
+ "mistakes": [
+  {
+   "problem": "一直踩板尾",
+   "fix": "重心移回中間。"
+  },
+  {
+   "problem": "浪已經夠快還一直扭",
+   "fix": "安靜站著。"
+  },
+  {
+   "problem": "待在浪底平水區",
+   "fix": "往上回到有斜度的地方。"
+  },
+  {
+   "problem": "跑到浪的前面",
+   "fix": "往下放再回來，或做 Cutback。"
+  },
+  {
+   "problem": "膝蓋鎖死",
+   "fix": "保持微彎。"
+  }
+ ],
+ "landDrills": [
+  "平衡練習：在平衡板或窄線上保持站姿，做小幅度的前後移動。",
+  "不轉彎練習：整道浪只微調，不做動作，比較每道滑多遠。",
+  "衝浪滑板（Surfskate）：在平整、沒有車的地面，戴安全帽和護具，先用走路的速度練。一次推動後安靜滑行，看能滑多遠。"
+ ],
+ "mastered": [
+  "不扭動也有速度。",
+  "能長時間停在高線。",
+  "身體看起來很安靜。"
+ ],
+ "differences": [],
+ "sources": [
+  {
+   "title": "Trim and Down the Line Surfing（Rapture Surfcamps）",
+   "url": "https://www.rapturecamps.com/learn-to-surf/surf-maneuvers/trim-and-down-the-line"
+  },
+  {
+   "title": "Highlining: The Greatest Non-Maneuver in Surfing（The Inertia）",
+   "url": "https://www.theinertia.com/surf/highlining-the-greatest-non-maneuver-in-surfing/"
+  },
+  {
+   "title": "An upshifter's guide to getting the most out of a bigger rig（Wavelength）",
+   "url": "https://wavelengthmag.com/?p=50196"
+  }
+ ]
+}

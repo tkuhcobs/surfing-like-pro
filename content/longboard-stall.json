@@ -1,0 +1,90 @@
+{
+ "summary": "減速（Stall）是把重心移到後腳，讓板頭翹起、板子慢下來，等有力的浪追上來。它是走到板頭之前的關鍵準備。",
+ "prerequisites": [
+  "Trim（Trim）"
+ ],
+ "waveConditions": "你跑到浪的前面，後方浪正要變陡時使用。後面的人很近時不要突然減速。",
+ "steps": [
+  {
+   "title": "看後面的浪",
+   "text": "衝太前面、離白浪太遠，就該減速。"
+  },
+  {
+   "title": "往後走",
+   "text": "退到板尾附近，或把重心移到後腳。"
+  },
+  {
+   "title": "踩下板尾",
+   "text": "慢慢加壓，讓板頭翹起。不要突然猛踩。"
+  },
+  {
+   "title": "等浪變陡",
+   "text": "保持平衡，也可以用手輕拖浪壁。"
+  },
+  {
+   "title": "放開往前",
+   "text": "浪追上來時重心往前，重新加速。"
+  }
+ ],
+ "videos": [
+  {
+   "youtubeId": "vkWYIoVZW28",
+   "title": "How to Surf - Stall & Trim",
+   "author": "SurfingXtreme",
+   "note": "減速和 Trim 的示範。英文，約 1 分鐘。"
+  },
+  {
+   "youtubeId": "3Nc4Ix54XXI",
+   "title": "How to Recognise and Setup for NOSERIDE Sections (FULL POV EXAMPLES!) The Sunday Glide #128",
+   "author": "Ben Considine",
+   "note": "Ben Considine 說明怎麼看出並準備板頭浪段。英文，約 11 分鐘。"
+  }
+ ],
+ "mistakes": [
+  {
+   "problem": "踩太猛，整個停住",
+   "fix": "慢慢加壓。"
+  },
+  {
+   "problem": "身體僵直",
+   "fix": "彎膝，臀部低。"
+  },
+  {
+   "problem": "看板頭",
+   "fix": "看浪壁和後方的浪。"
+  },
+  {
+   "problem": "放開太晚",
+   "fix": "浪一變陡就往前。"
+  },
+  {
+   "problem": "後面有人還減速",
+   "fix": "先確認距離。"
+  }
+ ],
+ "landDrills": [
+  "前後移重心：陸上站姿，慢慢把重量移到後腳再移回來，10 次。",
+  "退步練習：在線上往後走兩步，再往前走回來。",
+  "每道浪減速一次：先輕輕踩，感覺板子慢下來，再放開。"
+ ],
+ "mastered": [
+  "能停在有力的浪段前等它。",
+  "能控制減多少速度。",
+  "減速後能接著往前走。"
+ ],
+ "differences": [],
+ "sources": [
+  {
+   "title": "How to stall a surfboard（SurferToday）",
+   "url": "https://www.surfertoday.com/surfing/how-to-stall-a-surfboard/amp"
+  },
+  {
+   "title": "The Science of Noseriding（Rise Up Surf Retreats）",
+   "url": "https://www.riseupsurf.com/the-science-of-noseriding/"
+  },
+  {
+   "title": "Trim and Down the Line Surfing（Rapture Surfcamps）",
+   "url": "https://www.rapturecamps.com/learn-to-surf/surf-maneuvers/trim-and-down-the-line"
+  }
+ ]
+}

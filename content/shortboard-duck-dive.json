@@ -1,0 +1,98 @@
+{
+ "summary": "鴨潛（Duck dive）是把整塊短板壓到浪下面，讓浪從頭上過去的越浪方式。它適合浮力小的板，厚重的板壓不下去，要改用推板或烏龜翻。",
+ "prerequisites": [
+  "趴板划水（共通基礎）",
+  "越浪（共通基礎）"
+ ],
+ "waveConditions": "先在平靜的深水練，再到及腰、及胸的白浪。水太淺時不要做，板頭或頭部可能撞到底。浮力約 45 公升以上的板很難壓下去。",
+ "steps": [
+  {
+   "title": "加速划",
+   "text": "正對著浪，用 3 到 4 下有力的划水累積速度。不要在浪前停下來。"
+  },
+  {
+   "title": "壓板頭",
+   "text": "浪到前方約 1 到 2 個身長時，抓住胸口旁的板緣，手臂推直，把板頭壓下去。"
+  },
+  {
+   "title": "壓板尾",
+   "text": "馬上用膝蓋或後腳把板尾也壓下去，讓整塊板沉到水裡。"
+  },
+  {
+   "title": "貼著浪底過",
+   "text": "收下巴、身體貼近板子，讓浪從上方通過。"
+  },
+  {
+   "title": "板頭朝上",
+   "text": "浪一過就把板頭帶往上，順勢浮出，立刻繼續划。"
+  }
+ ],
+ "videos": [
+  {
+   "youtubeId": "yEI8IVZV46s",
+   "title": "How to Duck Dive | Surfing Tutorial to Pass the Break Efficiently",
+   "author": "Barefoot Surf",
+   "note": "Barefoot Surf 分解鴨潛動作。英文，約 6 分鐘。"
+  },
+  {
+   "youtubeId": "OuzRMrMPWus",
+   "title": "How To Duck Dive Like A Pro In TWO MINUTES",
+   "author": "Kale Brock (Kale Brock)",
+   "note": "Kale Brock 的兩分鐘重點版。英文，約 3 分鐘。"
+  },
+  {
+   "youtubeId": "AMDvj9EwtKI",
+   "title": "How To Duck Dive: Surf Tutorial",
+   "author": "Holly Beck",
+   "note": "職業選手 Holly Beck 示範並分析。英文，約 6 分鐘。"
+  }
+ ],
+ "mistakes": [
+  {
+   "problem": "太晚才壓",
+   "fix": "提早到浪前 1 到 2 個身長開始。"
+  },
+  {
+   "problem": "只壓下板頭",
+   "fix": "板頭下去後，立刻用膝蓋或腳壓板尾，否則白浪會抓住翹起的板尾。"
+  },
+  {
+   "problem": "停在原地才潛",
+   "fix": "保持划水的速度進去。"
+  },
+  {
+   "problem": "抬頭看浪",
+   "fix": "收下巴，身體貼近板子。"
+  },
+  {
+   "problem": "丟掉板子",
+   "fix": "抓牢板緣，後面可能有人。"
+  }
+ ],
+ "landDrills": [
+  "平靜深水練習：划 5 到 6 下，壓板頭、壓板尾，停 2 到 3 秒再浮出，做 10 次。",
+  "逐步加大：從小白浪開始，白浪越大，越早開始壓。",
+  "不要獨自在水裡練憋氣，也不要在水裡憋到極限。"
+ ],
+ "mastered": [
+  "整塊板都能沉下去。",
+  "浪過後仍往前，沒有被推回岸邊。",
+  "能連續通過三道浪。"
+ ],
+ "differences": [
+  {
+   "topic": "多早開始壓",
+   "text": "Rapture Surfcamps 建議浪到前方 1 到 2 個身長就開始；Ombe 提醒太早潛反而會待在亂流裡，要等浪唇接近。先照距離練，再依浪的大小微調。"
+  }
+ ],
+ "sources": [
+  {
+   "title": "How to Duck Dive a Surfboard（Rapture Surfcamps）",
+   "url": "https://www.rapturecamps.com/learn-to-surf/paddling/duck-dive/"
+  },
+  {
+   "title": "Improve Your Duck Dive in 4 Simple Steps（Ombe）",
+   "url": "https://ombe.co/guides/improve-your-duck-dive-in-4-simple-steps"
+  }
+ ]
+}

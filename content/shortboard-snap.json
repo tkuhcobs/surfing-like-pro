@@ -1,0 +1,93 @@
+{
+ "summary": "Snap 是在浪頂最陡的地方，用後腳和上半身快速帶動，讓板子短而急地轉向。它比浪頂轉向更垂直、更快。",
+ "prerequisites": [
+  "浪頂轉向（Top turn）",
+  "浪底轉向（Bottom turn）"
+ ],
+ "waveConditions": "需要陡、有推力的浪唇，而且後面還有浪可以滑。軟而塌的浪沒有足夠的支撐。",
+ "steps": [
+  {
+   "title": "垂直上浪",
+   "text": "用深的浪底轉向累積速度，盡量垂直往上。"
+  },
+  {
+   "title": "壓縮",
+   "text": "接近浪唇時收起腿，保持身體在板子上方。"
+  },
+  {
+   "title": "甩肩膀",
+   "text": "頭和肩膀快速轉回浪底方向。轉得慢，就會變成一般的浪頂轉向。"
+  },
+  {
+   "title": "推板尾",
+   "text": "重量大幅移到後腳，把板尾推出去。"
+  },
+  {
+   "title": "重心回中",
+   "text": "轉完馬上把重心移回板中央，彎膝落下。"
+  }
+ ],
+ "videos": [
+  {
+   "youtubeId": "GHNhdcXzPOA",
+   "title": "How To Frontside Snap | The ULTIMATE Tutorial (POV + Skate Simulation)",
+   "author": "Surfing With Noz",
+   "note": "Noz 的正面 Snap 完整教學。英文，約 7 分鐘。"
+  },
+  {
+   "youtubeId": "FlfEFrTb-ts",
+   "title": "How to Frontside SNAP | Surfing Pro Tips with Lakey Peterson",
+   "author": "Lakey Peterson",
+   "note": "職業選手 Lakey Peterson 講解正面 Snap。英文，約 11 分鐘。"
+  },
+  {
+   "youtubeId": "ay3Q4_Gtskk",
+   "title": "How to do a Backside Snap with Damien Hobgood",
+   "author": "Surfline",
+   "note": "Damien Hobgood 講解背面 Snap。英文，約 2 分鐘。"
+  }
+ ],
+ "mistakes": [
+  {
+   "problem": "上浪角度太平",
+   "fix": "浪底轉向做深一點，板頭更朝上。"
+  },
+  {
+   "problem": "後腳壓力不足",
+   "fix": "到浪唇時把重量大幅移到後腳。"
+  },
+  {
+   "problem": "上半身轉太慢",
+   "fix": "頭和肩膀先甩，板子才跟得上。"
+  },
+  {
+   "problem": "轉完板子跑掉",
+   "fix": "核心出力，身體維持在板子上方。"
+  },
+  {
+   "problem": "落下時腿打直",
+   "fix": "彎膝吸收。"
+  }
+ ],
+ "landDrills": [
+  "快轉上半身：陸上站姿蹲低，頭肩快速轉回，腳不動。",
+  "衝浪滑板（Surfskate）：在平整、沒有車的地面，戴安全帽和護具，先用走路的速度練。",
+  "分五次進步：先衝高、再加後腳壓力、再加轉速、合起來、最後加上乾淨落下。"
+ ],
+ "mastered": [
+  "在浪唇處改變方向，而不是在浪壁中間。",
+  "轉完仍站在板子中央。",
+  "能接著往前滑。"
+ ],
+ "differences": [],
+ "sources": [
+  {
+   "title": "Snap: Explosive Redirection at the Lip（Rapture Surfcamps）",
+   "url": "https://www.rapturecamps.com/learn-to-surf/surf-maneuvers/snap"
+  },
+  {
+   "title": "Top Turn: Redirecting at the Lip（Rapture Surfcamps）",
+   "url": "https://www.rapturecamps.com/learn-to-surf/surf-maneuvers/top-turn"
+  }
+ ]
+}

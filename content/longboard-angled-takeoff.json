@@ -1,0 +1,97 @@
+{
+ "summary": "斜向起乘（Angled takeoff）是還沒站起來，板頭就先帶向浪肩，站起來就能橫著走，不用先衝到浪底。",
+ "prerequisites": [
+  "提早抓浪（Early entry）"
+ ],
+ "waveConditions": "方向明確、浪肩打開的浪。先在緩浪練，浪越陡、角度要抓得越準。",
+ "steps": [
+  {
+   "title": "選方向",
+   "text": "划之前看浪往哪邊開，並確認那一側沒有人。"
+  },
+  {
+   "title": "斜著划",
+   "text": "板頭稍微偏向浪肩，約 10 到 20 度。太斜會失去速度。"
+  },
+  {
+   "title": "靠浪側壓",
+   "text": "板子開始滑時，輕輕往靠浪側傾，讓板緣咬住。"
+  },
+  {
+   "title": "看著浪肩站起",
+   "text": "不要看下面，身體會跟著視線轉。"
+  },
+  {
+   "title": "進入高線",
+   "text": "站穩後維持在浪壁上段。掉太低時，再用一個緩的浪底轉向上來。"
+  }
+ ],
+ "videos": [
+  {
+   "youtubeId": "GB5Hudzpg8I",
+   "title": "How to Angle Your Takeoff Step-by-Step",
+   "author": "Barefoot Surf",
+   "note": "Barefoot Surf 分步驟教學。英文，約 7 分鐘。"
+  },
+  {
+   "youtubeId": "ov8mV5OQg-0",
+   "title": "10 Angled Takeoff Mistakes That Hold Surfers Back",
+   "author": "Barefoot Surf",
+   "note": "10 個常見錯誤。英文，約 7 分鐘。"
+  },
+  {
+   "youtubeId": "NTCjqsb54E8",
+   "title": "Learn how to angle take off on the waves and why it is so important for your surfing | Angle Takeoff",
+   "author": "Shannon Ainslie",
+   "note": "為什麼要斜向起乘。英文，約 5 分鐘。"
+  }
+ ],
+ "mistakes": [
+  {
+   "problem": "划的時候偏太多",
+   "fix": "控制在 10 到 20 度，太斜會抓不到浪。"
+  },
+  {
+   "problem": "往下看",
+   "fix": "看浪肩。"
+  },
+  {
+   "problem": "站起來太直",
+   "fix": "蹲低落地。"
+  },
+  {
+   "problem": "板緣壓太重",
+   "fix": "輕輕壓就好。"
+  },
+  {
+   "problem": "沒看那一側有沒有人",
+   "fix": "划之前先看浪峰和浪肩。"
+  }
+ ],
+ "landDrills": [
+  "斜向起乘：在沙上畫板子和浪肩方向，朝浪肩起乘，左右各 10 下。",
+  "視線練習：起乘時全程看著側前方的目標。",
+  "先直後斜：同一節前半直直下浪，後半再慢慢加角度。"
+ ],
+ "mastered": [
+  "站起來就已經橫著走。",
+  "左右兩邊都會。",
+  "不會衝到浪底。"
+ ],
+ "differences": [
+  {
+   "topic": "什麼時候開始斜",
+   "text": "Rapture Surfcamps 建議划水時就偏 10 到 20 度；Ombe 主張先直直划，等浪抬起你時再用身體帶出角度，因為斜著划會掉速。兩種都可以試，抓不到浪時就先划直一點。"
+  }
+ ],
+ "sources": [
+  {
+   "title": "How to angle the take-off and common mistakes（Ombe）",
+   "url": "https://www.ombe.co/guides/how-to-angle-the-take-off-and-common-mistakes"
+  },
+  {
+   "title": "How to Catch Unbroken (Green) Waves（Rapture Surfcamps）",
+   "url": "https://www.rapturecamps.com/learn-to-surf/wave-knowledge/catching-unbroken-waves"
+  }
+ ]
+}

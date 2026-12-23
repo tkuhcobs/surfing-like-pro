@@ -1,0 +1,101 @@
+{
+ "summary": "高低線控速是依前方浪壁選路線：走高線收集速度，必要時往下放，通過快要崩的浪段。",
+ "prerequisites": [
+  "Trim（Trim）",
+  "弧線浪底轉向（Bottom turn）"
+ ],
+ "waveConditions": "浪壁長、快慢有變化的浪最適合。前方整段一起蓋下來時，提早離開。",
+ "steps": [
+  {
+   "title": "先看前面",
+   "text": "看前方兩三個板身的浪壁：是陡、是緩，還是要崩了。"
+  },
+  {
+   "title": "走高線",
+   "text": "留在上三分之一，累積高度和速度。"
+  },
+  {
+   "title": "往下放",
+   "text": "把高度換成速度，重心略往前。"
+  },
+  {
+   "title": "走低線",
+   "text": "從要崩的浪段下方通過，不要停在平水區。"
+  },
+  {
+   "title": "回到高線",
+   "text": "一通過就轉回浪壁上段。"
+  }
+ ],
+ "videos": [
+  {
+   "youtubeId": "HDMxcbf5RfU",
+   "title": "Surf the highline for speed",
+   "author": "Surf Simply",
+   "note": "Surf Simply 說明高線為什麼快。英文，約 1 分鐘。"
+  },
+  {
+   "youtubeId": "-wyugjxjq6U",
+   "title": "Devon Howard: How to Generate Speed on Midlengths",
+   "author": "Basis Surf",
+   "note": "Devon Howard 談中尺寸怎麼產生速度。英文，約 16 分鐘。"
+  },
+  {
+   "youtubeId": "C8bKFl-j3sk",
+   "title": "Surf Faster on Every Wave | The High Line",
+   "author": "Level Up Surf Coaching",
+   "note": "用高線通過浪段。英文，約 4 分鐘。"
+  }
+ ],
+ "mistakes": [
+  {
+   "problem": "只看板子前面",
+   "fix": "視線放遠。"
+  },
+  {
+   "problem": "浪底轉向太用力",
+   "fix": "弧線放緩，保留速度。"
+  },
+  {
+   "problem": "掉到浪壁下三分之一還停著",
+   "fix": "馬上往上走。"
+  },
+  {
+   "problem": "太高卡在浪唇",
+   "fix": "往下放一點。"
+  },
+  {
+   "problem": "每一段都想衝過去",
+   "fix": "看到整排要蓋就離開。"
+  }
+ ],
+ "landDrills": [
+  "看影片暫停：在每段浪前暫停，說出要走高還是走低。",
+  "衝浪滑板（Surfskate）：在平整、沒有車的地面，戴安全帽和護具，先用走路的速度練。用高低起伏的路線滑行。",
+  "整節只換高低線，不做其他動作。"
+ ],
+ "mastered": [
+  "會依浪壁選路線。",
+  "能通過快崩的浪段。",
+  "高低切換時不掉速。"
+ ],
+ "differences": [],
+ "sources": [
+  {
+   "title": "Highlining: The Greatest Non-Maneuver in Surfing（The Inertia）",
+   "url": "https://www.theinertia.com/surf/highlining-the-greatest-non-maneuver-in-surfing/"
+  },
+  {
+   "title": "Trim and Down the Line Surfing（Rapture Surfcamps）",
+   "url": "https://www.rapturecamps.com/learn-to-surf/surf-maneuvers/trim-and-down-the-line"
+  },
+  {
+   "title": "The art of drawing a line on a wave（SurferToday）",
+   "url": "https://www.surfertoday.com/surfing/the-art-of-drawing-a-line-on-a-wave/amp"
+  },
+  {
+   "title": "An upshifter's guide to getting the most out of a bigger rig（Wavelength）",
+   "url": "https://wavelengthmag.com/?p=50196"
+  }
+ ]
+}

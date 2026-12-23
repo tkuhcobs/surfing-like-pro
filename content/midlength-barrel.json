@@ -1,0 +1,100 @@
+{
+ "summary": "用中尺寸板騎管浪，要更早選好路線、少做動作。板子長，在裡面沒有太多空間調整。",
+ "prerequisites": [
+  "高低線控速（High and low line）",
+  "Trim（Trim）"
+ ],
+ "waveConditions": "先選沙底、小而中空、有出口的浪。先確認水深和底部。礁岩浪建議戴頭盔、穿防撞背心，不要單獨下水。又陡又急的浪，長一點的板更容易插水。",
+ "steps": [
+  {
+   "title": "提早選線",
+   "text": "看到前方變陡就決定高度。"
+  },
+  {
+   "title": "走高線進去",
+   "text": "速度剛好就不要大減速。太前面時，用後腳輕踩或手拖浪壁微調。"
+  },
+  {
+   "title": "蹲低靠浪",
+   "text": "膝蓋深彎，前手指向出口。"
+  },
+  {
+   "title": "保持不動",
+   "text": "眼睛看出口，只做很小的微調。"
+  },
+  {
+   "title": "順著衝出去",
+   "text": "重心往前，保持低姿勢直到完全出來。"
+  }
+ ],
+ "videos": [
+  {
+   "youtubeId": "wUkmZjfNyV0",
+   "title": "You'll never get barrelled until you understand this | IN-DEPTH SURF LESSON",
+   "author": "Kale Brock (Kale Brock)",
+   "note": "管浪的原理和選位（短板示範）。英文，約 20 分鐘。"
+  },
+  {
+   "youtubeId": "L_tLgBaXUOY",
+   "title": "How To Surf Your First Barrel | How To Barrel Ride | Surfing Barrels For Intermediate Surfers | Surf",
+   "author": "Shannon Ainslie",
+   "note": "第一個管浪怎麼開始（短板示範）。英文，約 8 分鐘。"
+  }
+ ],
+ "mistakes": [
+  {
+   "problem": "站太高",
+   "fix": "把身體縮小。"
+  },
+  {
+   "problem": "在裡面做大動作",
+   "fix": "安靜站穩。"
+  },
+  {
+   "problem": "看浪唇",
+   "fix": "看出口。"
+  },
+  {
+   "problem": "太晚選線",
+   "fix": "還沒變陡就先決定。"
+  },
+  {
+   "problem": "進了沒有出口的浪",
+   "fix": "整排要蓋的浪就放掉。"
+  }
+ ],
+ "landDrills": [
+  "低蹲停留：深蹲、前手指向前方，停 20 到 30 秒。",
+  "安全小浪練減速和再加速。",
+  "岸上判斷：說出哪些中空的浪有出口。"
+ ],
+ "mastered": [
+  "進去之前就選好路線。",
+  "在裡面不慌張。",
+  "能從出口滑出來。"
+ ],
+ "differences": [
+  {
+   "topic": "專門談中尺寸管浪的資料很少",
+   "text": "這一頁的動作來自一般管浪教學，再依中尺寸轉向較慢的特性調整。實際下水前，請教練看過你的板和浪點。"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Barrel Riding: Inside the Tube（Rapture Surfcamps）",
+   "url": "https://www.rapturecamps.com/learn-to-surf/surf-maneuvers/barrel-riding/"
+  },
+  {
+   "title": "How to get barreled（SurferToday）",
+   "url": "https://www.surfertoday.com/surfing/how-to-get-barreled/amp"
+  },
+  {
+   "title": "How to stall a surfboard（SurferToday）",
+   "url": "https://www.surfertoday.com/surfing/how-to-stall-a-surfboard/amp"
+  },
+  {
+   "title": "An upshifter's guide to getting the most out of a bigger rig（Wavelength）",
+   "url": "https://wavelengthmag.com/?p=50196"
+  }
+ ]
+}

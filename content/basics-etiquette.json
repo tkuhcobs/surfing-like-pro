@@ -1,0 +1,98 @@
+{
+ "summary": "浪權（Right of way）決定一道浪該由誰騎。最靠近浪峰、也就是浪最先碎的地方的人優先。守規矩不只是禮貌，也能避免板子和人互撞。",
+ "prerequisites": [
+  "安全與離岸流（Safety）"
+ ],
+ "waveConditions": "人越多，浪權越重要。新手選人少的角落或白浪區練習，先不要擠進滿是高手的起乘區。",
+ "steps": [
+  {
+   "title": "看崩浪點",
+   "text": "浪最先碎的地方叫浪峰（Peak）。最靠近那裡、或已經站在浪上的人優先。"
+  },
+  {
+   "title": "起乘前先看兩邊",
+   "text": "確認沒有人在浪上或位置比你更好。左右都能騎時，先喊「我走左」或「我走右」。"
+  },
+  {
+   "title": "讓出浪",
+   "text": "別人優先就停止划水，把板子拉回來。不小心搶了浪，馬上離開並道歉。"
+  },
+  {
+   "title": "繞路出去",
+   "text": "走沒有碎浪的水道。有人迎面騎來時，往他後方的白浪走，不要從他前方的浪肩橫越。遇浪抓牢板子，不要丟板。"
+  }
+ ],
+ "videos": [
+  {
+   "youtubeId": "XCaiQYVEut4",
+   "title": "Surf Etiquette | Top 9 Surf Rules you Need to Know",
+   "author": "Barefoot Surf",
+   "note": "Barefoot Surf 整理的 9 條浪上規則。英文，約 8 分鐘。"
+  },
+  {
+   "youtubeId": "E3rLJQn8SfE",
+   "title": "Stop snaking, getting in the way or dropping in | Surf Etiquette Lesson",
+   "author": "Kale Brock (Kale Brock)",
+   "note": "Kale Brock 講解搶浪、繞位和擋路。英文，約 11 分鐘。"
+  },
+  {
+   "youtubeId": "QJmN9nFK8oY",
+   "title": "Surf Etiquette and 20 Surf Rules Explained in 2 minutes | How To Surf",
+   "author": "Lapoint Surf Camps",
+   "note": "快速看完 20 條規則。英文，約 3 分鐘。"
+  }
+ ],
+ "mistakes": [
+  {
+   "problem": "搶別人的浪（Drop in）",
+   "fix": "起乘前一定先看浪峰那一側。已經搶了就從浪背離開並道歉。"
+  },
+  {
+   "problem": "繞到別人內側（Snaking）",
+   "fix": "別人已經就位時，等下一道。"
+  },
+  {
+   "problem": "從浪區正中央划出去",
+   "fix": "繞遠一點，走水道。"
+  },
+  {
+   "problem": "遇浪就丟板",
+   "fix": "抓牢板子，用推板、烏龜翻或鴨潛通過。"
+  },
+  {
+   "problem": "每道浪都要",
+   "fix": "騎過幾道後，讓給等待的人。"
+  },
+  {
+   "problem": "在不熟的浪點直接搶位",
+   "fix": "先觀察當地人怎麼輪，再加入。"
+  }
+ ],
+ "landDrills": [
+  "看浪猜優先：在岸上看別人衝浪，每道浪都說出誰有優先權。",
+  "喊方向：練習大聲喊「左」「右」「你先」。",
+  "畫路線：在沙上畫出浪峰、浪肩和水道，標出自己划出去的路線。"
+ ],
+ "mastered": [
+  "每次起乘前都會自動看向浪峰。",
+  "能立刻說出誰有優先權。",
+  "划出去時不會擋到別人的路線。",
+  "犯錯時會馬上離開並道歉。"
+ ],
+ "differences": [
+  {
+   "topic": "排隊輪流適用哪裡",
+   "text": "Barefoot Surf Travel 說礁岩和岬角浪點常照順序排隊，沙灘浪則有多個起乘點，擁擠時主要只剩「不搶浪」這一條。到新浪點先觀察最保險。"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Surf Etiquette: 10 Rules a Beginner needs to know（Barefoot Surf Travel）",
+   "url": "https://barefootsurftravel.com/?p=8729"
+  },
+  {
+   "title": "Surf Etiquette: The Unwritten Rules Every Surfer Must Know（Rapture Surfcamps）",
+   "url": "https://www.rapturecamps.com/blog/surf-etiquette-for-surfers"
+  }
+ ]
+}

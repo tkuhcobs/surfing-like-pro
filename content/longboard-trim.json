@@ -1,0 +1,92 @@
+{
+ "summary": "長板的 Trim（貼浪滑行）是用前後站位和很小的板緣壓力，讓板子停在最順、最快的線上。走板和站板頭都從這裡開始。",
+ "prerequisites": [
+  "斜向起乘（Angled takeoff）"
+ ],
+ "waveConditions": "長而緩、崩得平均的浪。浪陡就走高，浪緩就走中段。",
+ "steps": [
+  {
+   "title": "到浪壁上段",
+   "text": "輕壓靠浪側的板緣，讓板子橫著走。"
+  },
+  {
+   "title": "往前站",
+   "text": "用小步往前，找到不推水、滑得最順的位置。"
+  },
+  {
+   "title": "重心在板中",
+   "text": "膝蓋微彎，板頭微微離水。"
+  },
+  {
+   "title": "保持",
+   "text": "變慢就往前一點，太快或板頭要插水就往後一點。"
+  }
+ ],
+ "videos": [
+  {
+   "youtubeId": "_yY80_i4i74",
+   "title": "How to get into trim or the Highline. Mastering the art of longboarding.",
+   "author": "Isaac Wood",
+   "note": "長板怎麼進入高線。英文，約 2 分鐘。"
+  },
+  {
+   "youtubeId": "vkWYIoVZW28",
+   "title": "How to Surf - Stall & Trim",
+   "author": "SurfingXtreme",
+   "note": "減速和 Trim 的切換。英文，約 1 分鐘。"
+  },
+  {
+   "youtubeId": "EpZdE7Ebwow",
+   "title": "THE LONGBOARD SECRETS I wish I knew when I started!",
+   "author": "Longboard Sessions",
+   "note": "長板的基本觀念。英文，約 6 分鐘。"
+  }
+ ],
+ "mistakes": [
+  {
+   "problem": "一直站在板尾",
+   "fix": "往前走，板頭才不會翹高煞車。"
+  },
+  {
+   "problem": "膝蓋鎖死",
+   "fix": "保持微彎。"
+  },
+  {
+   "problem": "板緣壓太重",
+   "fix": "放輕，只要能維持方向。"
+  },
+  {
+   "problem": "跑到浪的前面",
+   "fix": "往後站減速，或轉回來。"
+  },
+  {
+   "problem": "板頭快插水還站前面",
+   "fix": "馬上往後退。"
+  }
+ ],
+ "landDrills": [
+  "窄線走路：在地上的線走小步，膝蓋微彎，眼睛看前方。",
+  "平衡練習：平衡板上做很小的前後移動。",
+  "不轉彎練習：整道浪只用站位控制快慢。"
+ ],
+ "mastered": [
+  "板子安靜又快。",
+  "會用前後站位控制速度。",
+  "能停在高線上。"
+ ],
+ "differences": [],
+ "sources": [
+  {
+   "title": "Trim and Down the Line Surfing（Rapture Surfcamps）",
+   "url": "https://www.rapturecamps.com/learn-to-surf/surf-maneuvers/trim-and-down-the-line"
+  },
+  {
+   "title": "Highlining: The Greatest Non-Maneuver in Surfing（The Inertia）",
+   "url": "https://www.theinertia.com/surf/highlining-the-greatest-non-maneuver-in-surfing/"
+  },
+  {
+   "title": "The art of drawing a line on a wave（SurferToday）",
+   "url": "https://www.surfertoday.com/surfing/the-art-of-drawing-a-line-on-a-wave/amp"
+  }
+ ]
+}
