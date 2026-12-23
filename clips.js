@@ -25,7 +25,7 @@ const CLIPS = (() => {
       mod: (q, t) => { const z = bad(q, t); return Object.fromEntries(Object.entries(z).map(([n, v]) => [n, mix(v, q[n], w)])); } };
   };
   const route = bad => s => { const k = s % 8, right = k >= 4; return { right, t: ease(clamp((k % 4) / 3.5)), path: right ? TURN : bad, zoom: 1, follow: .15, ghost: right ? null : TURN, ahead: false }; };
-  const flat = [[0, 0], [.02, 0]], ground = { land: true, still: true, path: flat, t: .5, ahead: false, aim: [.05, .72, 0], view: { yaw: -.35, el: .16 }, mirror: false, zoom: 1 };
+  const flat = [[0, 0], [.02, 0]], ground = { land: true, still: true, path: flat, t: .5, ahead: false, aim: [.05, .72, 0], view: { yaw: -.35, el: .16 }, zoom: 1 };
   // 動作裡最能看出這個錯誤的時段
   const windowOf = (m, kind) => { const s = m.stops, n = s.length, i = { toofar: 0, tooback: 0, headdown: 0, stopdead: 1, sideways: 1, popnarrow: n - 1, noseheavy: n - 2, shuffle: 1, divelate: 2, diveshallow: 2 }[kind] ?? (m.sea ? n - 1 : Math.floor(n / 2)); const c = s[Math.max(0, Math.min(n - 1, i))]; return [clamp(c - .07), clamp(c + .09)]; };
   const fault = (id, kind) => {
@@ -65,7 +65,7 @@ const CLIPS = (() => {
     },
     skate: s => {
       const N = 40, path = Array.from({ length: N + 1 }, (_, i) => [i / N * 9 - 4.5, Math.sin(i / N * Math.PI * 4) * .75]), t = (s / 8) % 1, tilt = -Math.sin(t * Math.PI * 4) * .42;
-      return { land: true, skate: true, helmet: true, path, t, trailFrom: Math.max(0, t - .3), ahead: false, marks: false, zoom: .62, mirror: false, view: { yaw: .35, el: .5 }, aim: [path[Math.round(t * N)][0] * .999, .4, 0], follow: 1, target: [9, .8, 0],
+      return { land: true, skate: true, helmet: true, path, t, trailFrom: Math.max(0, t - .3), ahead: false, marks: false, zoom: .62, view: { yaw: .35, el: .5 }, aim: [path[Math.round(t * N)][0] * .999, .4, 0], follow: 1, target: [9, .8, 0],
         mod: () => ({ lean: tilt, hip: .56, bend: .26, twist: -.4, back: .5, shift: 0, pitch: 0 }) };
     },
     small: s => ({ R: 1.0, t: .5, path: [[3.2, FLAT + .55], [5.6, FLAT + .6]], still: false, xb: 1.6, marks: false, aim: [4.3, 1.05, 0], zoom: 1.2, mod: () => ({ lean: .08, hip: .66 + .04 * Math.sin(s * 2), bend: .26, back: .5, gx: 8, gu: 2 }) }),
@@ -78,7 +78,7 @@ function playClips(root, still) {
   const seen = new Set(), cache = {}, t0 = performance.now(); let raf = 0, last = 0;
   const show = (cv, s) => {
     const [id, kind] = cv.dataset.clip.split(':'), o = kind ? (cache[cv.dataset.clip] ||= CLIPS.fault(id, kind))(s) : CLIPS[id](s);
-    o.map ? paintMove(cv, id, { time: s, ...o }) : Scene.paint(cv, { time: s, ...o });
+    o.map ? paintMove(cv, id, { time: s, ...o }) : Scene.paint(cv, { time: s, ...o, mirror: Stance.regular });
     if ('right' in o) cv.parentElement.dataset.right = o.right;
   };
   const items = [...root.querySelectorAll('[data-clip]')], stop = new Map();
@@ -87,7 +87,8 @@ function playClips(root, still) {
     const now = (performance.now() - t0) / 1000;
     if (still) { const r = cv.parentElement.dataset.right === 'true'; show(cv, r ? 2 : 6); return; }
     stop.has(cv) ? stop.delete(cv) : stop.set(cv, now); b.setAttribute('aria-pressed', stop.has(cv)); }; });
+  const off = Stance.onChange(() => seen.forEach(cv => (still || stop.has(cv)) && show(cv, stop.get(cv) ?? 6)));
   const loop = now => { if (now - last > 30) { last = now; seen.forEach(cv => stop.has(cv) || show(cv, (now - t0) / 1000)); } raf = requestAnimationFrame(loop); };
   if (!still) raf = requestAnimationFrame(loop);
-  return () => { cancelAnimationFrame(raf); io.disconnect(); };
+  return () => { cancelAnimationFrame(raf); io.disconnect(); off(); };
 }

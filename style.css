@@ -135,3 +135,23 @@ main:focus { outline: 0; }
   .master { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 .warn { display: flex; gap: 10px; align-items: center; font-weight: 500; margin: 6px 0; } .warn svg { width: 28px; flex: none; }
+
+/* 站姿選擇 */
+.stance { display: flex; margin: 0; padding: 0; border: 1px solid var(--sea); border-radius: 22px; background: var(--foam); order: 2; }
+.top nav { margin-left: auto; }
+.stance label { position: relative; display: flex; align-items: center; min-height: 42px; padding: 0 14px; font-size: 15px; cursor: pointer; border-radius: 21px; }
+.stance label:has(:checked) { background: var(--deep); color: var(--foam); }
+.stance label:has(:focus-visible), .feet label:has(:focus-visible) { outline: 3px solid var(--sea); outline-offset: 2px; }
+.stance input, .feet input { position: absolute; opacity: 0; }
+.feet { background: #c7e1e4; padding: 24px var(--gutter) 56px; }
+.feet p { margin-top: 10px; max-width: 36em; }
+.feet fieldset { display: flex; gap: 20px; border: 0; margin: 24px 0 0; padding: 0; }
+.feet label { position: relative; display: grid; grid-template-columns: auto 1fr; column-gap: 18px; align-items: center; flex: 0 1 260px; padding: 14px 20px; cursor: pointer; border-bottom: 4px solid transparent; }
+.feet label:has(:checked) { background: var(--foam); border-color: var(--wax); }
+.feet svg { width: 54px; grid-row: span 2; } .feet b { font: 400 26px/1.2 var(--hand); align-self: end; } .feet span { align-self: start; }
+.feet .deck { fill: var(--foam); stroke: var(--sea); stroke-width: 2.5; } .feet svg path { fill: var(--deep); } .feet svg .deck { fill: var(--shallow); } .feet svg .lead { fill: var(--wax); stroke: var(--deep); stroke-width: 1.5; }
+.which { display: block; }
+[data-foot=r] .glyph, [data-foot=r] .master svg { transform: scaleX(-1); } [data-foot=r] .master svg:has(.c) { transform: none; }
+@media (max-width: 899px) { .stance { order: 0; } .stance label { min-height: 40px; padding: 0 12px; } .top nav { order: 3; margin: 0; } .feet fieldset { gap: 10px; } .feet label { flex: 1; padding: 12px; column-gap: 10px; } .feet svg { width: 42px; } .feet b { font-size: 22px; } }
+@media (max-width: 899px) { .top { gap: 0 8px; } .brand { font-size: 18px; white-space: nowrap; } .stance label { font-size: 14px; padding: 0 10px; } }
+.stage.flip .press svg { transform: scaleX(-1); }

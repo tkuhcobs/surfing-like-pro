@@ -76,7 +76,7 @@ function waveRoute(box, skills) {
       pts = skills.map((_, i) => [54 + (i % 2 ? 1 : -1) * (6 + 22 * i / (n - 1)), top + gap * i]);
       d = smooth([[54, -40], ...pts, [54, H + 40]]);
       svg.querySelector('.water').setAttribute('d', `${d}H0V-40Z`);
-      links.forEach((a, i) => a.style.cssText = `left:100px;right:72px;top:${pts[i][1] - 38}px`);
+      links.forEach((a, i) => a.style.cssText = `left:100px;right:56px;top:${pts[i][1] - 38}px`);
       marks.forEach((m, j) => m.style.cssText = `right:20px;top:${pts[firsts[j]][1] - 16}px`);
     }
     box.style.height = H + 'px';
