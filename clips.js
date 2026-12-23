@@ -74,11 +74,11 @@ const CLIPS = (() => {
   };
 })();
 // 只播放畫面內的動畫；點一下可暫停
-function playClips(root, still) {
+function playClips(root, still, backside = () => false) {
   const seen = new Set(), cache = {}, t0 = performance.now(); let raf = 0, last = 0;
   const show = (cv, s) => {
     const [id, kind] = cv.dataset.clip.split(':'), o = kind ? (cache[cv.dataset.clip] ||= CLIPS.fault(id, kind))(s) : CLIPS[id](s);
-    o.map ? paintMove(cv, id, { time: s, ...o }) : Scene.paint(cv, { time: s, ...o, mirror: Stance.regular });
+    o.map ? paintMove(cv, id, { time: s, ...o }) : Scene.paint(cv, { time: s, ...o, mirror: o.land ? Stance.regular : Stance.regular !== backside(), backside: !o.land && backside() });
     if ('right' in o) cv.parentElement.dataset.right = o.right;
   };
   const items = [...root.querySelectorAll('[data-clip]')], stop = new Map();
@@ -87,8 +87,9 @@ function playClips(root, still) {
     const now = (performance.now() - t0) / 1000;
     if (still) { const r = cv.parentElement.dataset.right === 'true'; show(cv, r ? 2 : 6); return; }
     stop.has(cv) ? stop.delete(cv) : stop.set(cv, now); b.setAttribute('aria-pressed', stop.has(cv)); }; });
-  const off = Stance.onChange(() => seen.forEach(cv => (still || stop.has(cv)) && show(cv, stop.get(cv) ?? 6)));
+  const refresh = () => seen.forEach(cv => (still || stop.has(cv)) && show(cv, stop.get(cv) ?? 6));
+  const off = Stance.onChange(refresh);
   const loop = now => { if (now - last > 30) { last = now; seen.forEach(cv => stop.has(cv) || show(cv, (now - t0) / 1000)); } raf = requestAnimationFrame(loop); };
   if (!still) raf = requestAnimationFrame(loop);
-  return () => { cancelAnimationFrame(raf); io.disconnect(); off(); };
+  return { refresh, stop: () => { cancelAnimationFrame(raf); io.disconnect(); off(); } };
 }

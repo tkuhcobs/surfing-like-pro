@@ -67,7 +67,7 @@ main:focus { outline: 0; }
 .stage.flip .cue { left: auto; right: var(--gutter); text-align: right; } .stage.flip .press { right: auto; left: 24px; }
 .cue { text-shadow: 0 0 6px var(--foam), 0 0 6px var(--foam), 0 0 3px var(--foam); }
 .cue b { display: block; font: 700 clamp(34px, 4.2vw, 56px)/1.2 var(--hand); } .cue span { font-size: 18px; }
-.press { position: absolute; right: 24px; bottom: 16px; margin: 0; text-align: center; font-size: 14px; } .press svg { display: block; width: 58px; margin: 0 auto 2px; overflow: visible; } .press circle { opacity: .85; }
+.press { position: absolute; right: 24px; bottom: 16px; margin: 0; text-align: center; font-size: 14px; } .press svg { display: block; width: 104px; margin: 0 auto 2px; overflow: visible; } .press circle { opacity: .85; }
 .ico { width: 20px; height: 20px; flex: none; }
 .ctrl { background: var(--deep); color: var(--foam); padding: 12px var(--gutter); display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; }
 .ctrl button, .ctrl label { font: 500 16px/1 "Noto Sans TC", sans-serif; }
@@ -127,7 +127,7 @@ main:focus { outline: 0; }
   .choose dl, .skill-head { grid-template-columns: minmax(0, 1fr); }
   .route-head { padding-top: 140px; } .skill-head { padding-top: 116px; }
   .wave .glyph { float: left; width: 56px; margin: 0 12px 0 0; }
-  #film { height: 400px; } .cue { top: 12px; } .press { right: 12px; bottom: 10px; } .press svg { width: 40px; }
+  #film { height: 400px; } .cue { top: 12px; } .press { right: 12px; bottom: 10px; } .press svg { width: 52px; }
   .strip { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .band { padding-block: 44px; } .videos { grid-template-columns: minmax(0, 1fr); }
   .clips { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 14px; } .clip canvas { height: 150px; }
@@ -154,4 +154,9 @@ main:focus { outline: 0; }
 [data-foot=r] .glyph, [data-foot=r] .master svg { transform: scaleX(-1); } [data-foot=r] .master svg:has(.c) { transform: none; }
 @media (max-width: 899px) { .stance { order: 0; } .stance label { min-height: 40px; padding: 0 12px; } .top nav { order: 3; margin: 0; } .feet fieldset { gap: 10px; } .feet label { flex: 1; padding: 12px; column-gap: 10px; } .feet svg { width: 42px; } .feet b { font-size: 22px; } }
 @media (max-width: 899px) { .top { gap: 0 8px; } .brand { font-size: 18px; white-space: nowrap; } .stance label { font-size: 14px; padding: 0 10px; } }
-.stage.flip .press svg { transform: scaleX(-1); }
+
+/* 腳壓圖 */
+.press { padding: 10px 10px 8px; background: #f6fafad9; border-radius: 14px; line-height: 1.45; }
+.press.goofy svg { transform: scaleX(-1); }
+.ends { display: flex; justify-content: space-between; } .load { display: block; font: 700 19px/1.4 var(--hand); }
+@media (max-width: 899px) { .press { font-size: 13px; padding: 6px 8px; } .load { font-size: 17px; } #film { height: 480px; } .press { bottom: 6px; } }

@@ -26,8 +26,8 @@ const Scene = (() => {
     { t: .82, lean: .3, hip: .7, bend: .24, twist: -.35, shift: .02, back: .56, pitch: .02, gx: 7.3, gu: 4.6 },
     { t: 1, lean: .08, hip: .85, bend: .18, twist: -.5, shift: .07, back: .42, pitch: 0, gx: 8, gu: 4.4 }];
   // 其他身體參數的預設值（站姿）。lay 趴下、arch 趴著時胸口抬高、grip 手撐板、ga 手撐的位置、stroke 划水、roll 翻板、spin 轉向、
-  // air 離開水面（負值為潛入水下）、fa/ba 前後腳位置、fl/bl 左右偏移、fh/bh 抬腳、slide 整個人前後挪、down 低頭看板
-  const REST = { lean: 0, hip: .52, bend: .32, twist: -.45, shift: 0, back: .5, pitch: 0, gx: 0, gu: 0, lay: 0, arch: .2, grip: 0, ga: .3, stroke: 0, roll: 0, spin: 0, air: 0, fa: .36, ba: -.44, fl: 0, bl: 0, fh: 0, bh: 0, slide: 0, down: 0, lead: .22 };
+  // air 離開水面（負值為潛入水下）、fa/ba 前後腳位置、fl/bl 左右偏移、fh/bh 抬腳、slide 整個人前後挪、down 低頭看板、tf/tb 前後腳掌轉向板頭的角度
+  const REST = { lean: 0, hip: .52, bend: .32, twist: -.45, shift: 0, back: .5, pitch: 0, gx: 0, gu: 0, lay: 0, arch: .2, grip: 0, ga: .3, stroke: 0, roll: 0, spin: 0, air: 0, fa: .36, ba: -.44, fl: 0, bl: 0, fh: 0, bh: 0, slide: 0, down: 0, lead: .22, tf: 0, tb: 0 };
   const NAMES = Object.keys(REST), ready = new WeakMap();
   const complete = keys => { // 每個關鍵姿勢只寫有變的參數，其餘沿用前一個
     if (!ready.has(keys)) { let p = REST; ready.set(keys, keys.map(k => p = { ...p, ...k })); }
@@ -50,7 +50,10 @@ const Scene = (() => {
       return .5 * (2 * b + (d - a) * k + (2 * a - 5 * b + 4 * d - e) * k * k + (3 * b - a - 3 * d + e) * k ** 3); });
   };
 
-  // opt: t 動作進度, time 秒, view {yaw, el}, mirror, zoom, follow, marks, mod(pose), path, R 浪的大小, xb 崩浪點, land, skate, helmet, labels
+  // 腳趾側佔的力道（0 到 1）：板往哪一側傾，就由那一側的腳掌施力
+  const toeShare = (q, backside) => .5 + .4 * clamp(q.lean / .5, -1, 1) * (backside ? -1 : 1);
+
+  // opt: backside 背面浪、t 動作進度, time 秒, view {yaw, el}, mirror, zoom, follow, marks, mod(pose), path, R 浪的大小, xb 崩浪點, land, skate, helmet, labels
   function render(ctx, W, H, opt) {
     const o = { t: .5, time: 0, view: VIEWS.beach, mirror: true, zoom: 1, follow: .35, marks: true, path: TURN, keys: KEYS, R: 2.15, board: 'short', ...opt };
     const { t, time, R, land, sea } = o, low = W < 420, sp = o.spots = {};
@@ -128,7 +131,8 @@ const Scene = (() => {
     const g0 = add(along || [cx, 0, 0], up, cu), i0 = add(along ? [0, 0, 0] : [-cu, 0, 0], up, cx);
     const f0 = add(mul(g0, Math.cos(q.spin)), i0, Math.sin(q.spin)), inn = add(mul(i0, Math.cos(q.spin)), g0, -Math.sin(q.spin));
     const f = unit(add(f0, n, q.pitch)), nn = unit(add(n, f0, -q.pitch));
-    const tip = q.lean + q.roll, deckUp = add(mul(nn, Math.cos(tip)), inn, Math.sin(tip)), lat = add(mul(inn, Math.cos(tip)), nn, -Math.sin(tip));
+    const tip = q.lean + q.roll, deckUp = add(mul(nn, Math.cos(tip)), inn, Math.sin(tip)), lat = mul(add(mul(inn, Math.cos(tip)), nn, -Math.sin(tip)), o.backside ? -1 : 1); // lat 是腳趾的方向；背面浪時背對浪壁
+    const toe = toeShare(q, o.backside);
     const bodyUp = unit(mix3(add(add(mul(nn, .62), [0, 1, 0], .38), inn, Math.tan(q.lean)), deckUp, q.lay));
     const base = add(add(here, n, .02), [0, 1, 0], q.air), J = (a, l, h) => add(add(add(base, f, a), lat, l), deckUp, h);
     const ride = o.skate ? .15 : land ? 0 : .09;
@@ -250,9 +254,10 @@ const Scene = (() => {
     }
 
     // 腳底壓力：越用力光圈越大
-    if (o.marks && q.lay < .4 && q.air < .15) [[footF, 1 - q.back], [footB, q.back]].forEach(([p, k]) => {
-      const oval = r => range(0, TAU, 20, a => add(add(p, f, Math.cos(a) * r), lat, Math.sin(a) * r * 1.15 + .02));
-      const r = .07 + .2 * k; ctx.globalAlpha = .5; fill(oval(r * (1 + .06 * Math.sin(time * 5))), C.wax); ctx.globalAlpha = 1; fill(oval(r * .62), C.wax, C.deep, 1);
+    if (o.marks && q.lay < .4 && q.air < .15) [[footF, 1 - q.back, q.tf], [footB, q.back, q.tb]].forEach(([p0, k, a]) => {
+      const ax = add(mul(lat, Math.cos(a)), f, Math.sin(a)); [[-.075, 1 - toe], [.1, toe]].forEach(([d, share]) => { const p = add(p0, ax, d);
+      const oval = r => range(0, TAU, 20, a => add(add(p, f, Math.cos(a) * r), lat, Math.sin(a) * r));
+      const r = .035 + .2 * Math.sqrt(k * share) - .02; ctx.globalAlpha = .5; fill(oval(r * (1 + .06 * Math.sin(time * 5))), C.wax); ctx.globalAlpha = 1; fill(oval(r * .62), C.wax, C.deep, 1); });
     });
 
     // 人物：有粗細的肢體，依遠近排序
@@ -265,12 +270,13 @@ const Scene = (() => {
     });
     const far = tint(C.deep, C.sea, .38), wet = C.deep;
     const backIsFar = depth(hipB) < depth(hipF), cF = backIsFar ? wet : far, cB = backIsFar ? far : wet;
-    const leg = (h, k, ft, c, dir) => {
+    const leg = (h, k, ft, c, dir, turn) => {
+      const fx = add(mul(lat, Math.cos(turn)), f, Math.sin(turn));
       const ankle = add(ft, deckUp, .07), calf = add(mix3(k, ankle, .35), unit(add(mul(lat, -1), bodyUp, .1)), .025);
       capsule(h, k, .098, .07, c); capsule(k, calf, .068, .066, c); capsule(calf, ankle, .066, .042, c); push(depth(k) + .02, e => { const [X, Y, s] = P(k); disc(X, Y, s * .07 + e, e ? C.foam : c); });
-      capsule(add(add(ft, lat, -.07), deckUp, .035), add(add(add(ft, lat, .13), f, dir), deckUp, .02), .04, .03, C.skin);
+      capsule(add(add(ft, fx, -.07), deckUp, .035), add(add(add(ft, fx, .13), f, dir), deckUp, .02), .04, .03, C.skin);
     };
-    leg(hipF, kF, footF, cF, .05); leg(hipB, kB, footB, cB, .01);
+    leg(hipF, kF, footF, cF, .05, q.tf); leg(hipB, kB, footB, cB, .01, q.tb);
     const arm = (s, e, h, c) => {
       capsule(s, e, .062, .048, c); capsule(e, mix3(e, h, .82), .048, .034, c);
       const d = unit(add(h, e, -1)); capsule(mix3(e, h, .84), add(h, d, .02), .034, .036, C.skin); capsule(h, add(h, d, .09), .03, .014, C.skin);
@@ -318,7 +324,7 @@ const Scene = (() => {
       }
     }
     o.after && o.after({ ctx, P, disc, line, surf, C });
-    return { q, target, P };
+    return { q, target, P, toe };
   }
 
   // 依裝置解析度調整 canvas，再畫一格
